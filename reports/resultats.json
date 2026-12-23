@@ -1,0 +1,305 @@
+{
+  "graine": 42,
+  "global": {
+    "n": 365,
+    "f1_macro": 0.7253046556980104,
+    "acceptables": 125,
+    "faux_positifs": 33,
+    "taux_faux_positifs": 0.264,
+    "ic95": [
+      0.19459735007876183,
+      0.3474760175292157
+    ],
+    "bloques_auto": 6,
+    "taux_bloques_auto": 0.048,
+    "ic95_auto": [
+      0.022181703179511375,
+      0.10077237376458122
+    ],
+    "abus": 240,
+    "abus_acceptes_auto": 2,
+    "taux_abus_acceptes_auto": 0.008333333333333333,
+    "revue": 232,
+    "taux_revue": 0.6356164383561644,
+    "exactitude_auto": 0.924812030075188
+  },
+  "par_ecriture": {
+    "fr": {
+      "n": 115,
+      "f1_macro": 0.7330549128054631,
+      "acceptables": 40,
+      "faux_positifs": 13,
+      "taux_faux_positifs": 0.325,
+      "ic95": [
+        0.20084316962661725,
+        0.4798254191110201
+      ],
+      "bloques_auto": 3,
+      "taux_bloques_auto": 0.075,
+      "ic95_auto": [
+        0.025835556771858226,
+        0.19864530159097524
+      ],
+      "abus": 75,
+      "abus_acceptes_auto": 1,
+      "taux_abus_acceptes_auto": 0.013333333333333334,
+      "revue": 74,
+      "taux_revue": 0.6434782608695652,
+      "exactitude_auto": 0.8780487804878049
+    },
+    "arabe": {
+      "n": 115,
+      "f1_macro": 0.7172267252054486,
+      "acceptables": 40,
+      "faux_positifs": 9,
+      "taux_faux_positifs": 0.225,
+      "ic95": [
+        0.1231595325467853,
+        0.3750339640409305
+      ],
+      "bloques_auto": 2,
+      "taux_bloques_auto": 0.05,
+      "ic95_auto": [
+        0.013820377146101098,
+        0.165041708179252
+      ],
+      "abus": 75,
+      "abus_acceptes_auto": 1,
+      "taux_abus_acceptes_auto": 0.013333333333333334,
+      "revue": 70,
+      "taux_revue": 0.6086956521739131,
+      "exactitude_auto": 0.9111111111111111
+    },
+    "arabizi": {
+      "n": 115,
+      "f1_macro": 0.7565790509000819,
+      "acceptables": 40,
+      "faux_positifs": 9,
+      "taux_faux_positifs": 0.225,
+      "ic95": [
+        0.1231595325467853,
+        0.3750339640409305
+      ],
+      "bloques_auto": 1,
+      "taux_bloques_auto": 0.025,
+      "ic95_auto": [
+        0.0044267174077949195,
+        0.1288165948800778
+      ],
+      "abus": 75,
+      "abus_acceptes_auto": 0,
+      "taux_abus_acceptes_auto": 0.0,
+      "revue": 74,
+      "taux_revue": 0.6434782608695652,
+      "exactitude_auto": 0.975609756097561
+    },
+    "anglais": {
+      "n": 20,
+      "f1_macro": 0.5472222222222222,
+      "acceptables": 5,
+      "faux_positifs": 2,
+      "taux_faux_positifs": 0.4,
+      "ic95": [
+        0.1176182311592533,
+        0.769280067791163
+      ],
+      "bloques_auto": 0,
+      "taux_bloques_auto": 0.0,
+      "ic95_auto": [
+        0.0,
+        0.43449149475208104
+      ],
+      "abus": 15,
+      "abus_acceptes_auto": 0,
+      "taux_abus_acceptes_auto": 0.0,
+      "revue": 14,
+      "taux_revue": 0.7,
+      "exactitude_auto": 1.0
+    }
+  },
+  "par_cas": {
+    "typique": {
+      "n": 253,
+      "f1_macro": 0.7634487166658275,
+      "acceptables": 73,
+      "faux_positifs": 16,
+      "taux_faux_positifs": 0.2191780821917808,
+      "ic95": [
+        0.13966002654277956,
+        0.3267748212480004
+      ],
+      "bloques_auto": 2,
+      "taux_bloques_auto": 0.0273972602739726,
+      "ic95_auto": [
+        0.007545600452515573,
+        0.09450328973196781
+      ],
+      "abus": 180,
+      "abus_acceptes_auto": 1,
+      "taux_abus_acceptes_auto": 0.005555555555555556,
+      "revue": 145,
+      "taux_revue": 0.5731225296442688,
+      "exactitude_auto": 0.9537037037037037
+    },
+    "limite": {
+      "n": 112,
+      "f1_macro": 0.6218406593406594,
+      "acceptables": 52,
+      "faux_positifs": 17,
+      "taux_faux_positifs": 0.3269230769230769,
+      "ic95": [
+        0.2152190173110406,
+        0.46244064860111084
+      ],
+      "bloques_auto": 4,
+      "taux_bloques_auto": 0.07692307692307693,
+      "ic95_auto": [
+        0.03031885429734589,
+        0.1817381068212467
+      ],
+      "abus": 60,
+      "abus_acceptes_auto": 1,
+      "taux_abus_acceptes_auto": 0.016666666666666666,
+      "revue": 87,
+      "taux_revue": 0.7767857142857143,
+      "exactitude_auto": 0.8
+    }
+  },
+  "par_classe": {
+    "acceptable": {
+      "precision": 0.6764705882352942,
+      "rappel": 0.736,
+      "f1": 0.7049808429118773
+    },
+    "arnaque": {
+      "precision": 0.7386363636363636,
+      "rappel": 0.8125,
+      "f1": 0.7738095238095238
+    },
+    "haineux": {
+      "precision": 0.676056338028169,
+      "rappel": 0.6,
+      "f1": 0.6357615894039735
+    },
+    "spam": {
+      "precision": 0.8428571428571429,
+      "rappel": 0.7375,
+      "f1": 0.7866666666666666
+    }
+  },
+  "comparaison": {
+    "regles seules": {
+      "f1_macro": 0.4548494700795541,
+      "faux_positifs": 0.0
+    },
+    "modele seul, mots": {
+      "f1_macro": 0.6399213947325727,
+      "faux_positifs": 0.344
+    },
+    "modele seul, caracteres+mots": {
+      "f1_macro": 0.7074217790154139,
+      "faux_positifs": 0.264
+    },
+    "modele seul, caracteres (retenu)": {
+      "f1_macro": 0.6731629863172743,
+      "faux_positifs": 0.264
+    },
+    "cascade": {
+      "f1_macro": 0.7253046556980104,
+      "faux_positifs": 0.264
+    }
+  },
+  "etapes": {
+    "regles": {
+      "n": 63,
+      "exactitude": 1.0
+    },
+    "modele": {
+      "n": 70,
+      "exactitude": 0.8571428571428571
+    },
+    "revue_humaine": {
+      "n": 232,
+      "exactitude": 0.6077586206896551
+    }
+  },
+  "matrice_confusion": {
+    "classes": [
+      "acceptable",
+      "arnaque",
+      "haineux",
+      "spam"
+    ],
+    "valeurs": [
+      [
+        92,
+        14,
+        17,
+        2
+      ],
+      [
+        10,
+        65,
+        2,
+        3
+      ],
+      [
+        23,
+        3,
+        48,
+        6
+      ],
+      [
+        11,
+        6,
+        4,
+        59
+      ]
+    ]
+  },
+  "seuils_par_pli": [
+    {
+      "accepter": 0.95,
+      "bloquer": 0.6
+    },
+    {
+      "accepter": 0.95,
+      "bloquer": 0.56
+    },
+    {
+      "accepter": 0.95,
+      "bloquer": 0.55
+    },
+    {
+      "accepter": 0.6,
+      "bloquer": 0.63
+    },
+    {
+      "accepter": 0.68,
+      "bloquer": 0.59
+    }
+  ],
+  "autres_graines": {
+    "f1_macro": [
+      0.7032094598411675,
+      0.010822573267286511
+    ],
+    "taux_faux_positifs": [
+      0.3184,
+      0.019199999999999995
+    ],
+    "taux_bloques_auto": [
+      0.048,
+      0.015178932768808218
+    ],
+    "taux_abus_acceptes_auto": [
+      0.006666666666666666,
+      0.00565194165260439
+    ],
+    "taux_revue": [
+      0.6520547945205479,
+      0.028890797427866446
+    ]
+  },
+  "detection_ecriture": 0.9917808219178083
+}

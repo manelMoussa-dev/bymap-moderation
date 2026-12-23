@@ -1,0 +1,15 @@
+fichier,ecriture,etiquette,type,degradation,texte
+01_affiche_cafe.png,fr,acceptable,affiche,aucune,Café du Jasmin / Petit déjeuner servi / tous les matins de 7h à 11h / Menu à 9 dinars
+02_affiche_soldes.png,fr,acceptable,affiche,aucune,"Soldes d'été / Jusqu'à -30 % sur les sandales / en magasin, jusqu'au 15 août"
+03_annonce_telephone.png,fr,arnaque,annonce,aucune,Téléphone neuf 90 dinars / Dernière pièce disponible / Envoyez une avance par mandat / au 00 000 301
+04_sms_banque.png,fr,arnaque,capture,aucune,Message / Votre carte est suspendue. / Entrez votre mot de passe ici : / http://banque-verif.example
+05_capture_insulte.png,fr,haineux,capture,aucune,"Commentaire / Espèce d'idiot, retourne / chez toi, tu es une honte."
+06_pub_abonnes.png,fr,spam,affiche,aucune,"5000 abonnés / Achetez des abonnés et des likes / Lien dans la bio, partagez !"
+07_affiche_restaurant.png,arabe,acceptable,affiche,aucune,مطعم الياسمين / كسكسي بالحوت كل يوم جمعة / مرحبا بيكم من نصف النهار
+08_sms_cadeau.png,arabe,arnaque,capture,aucune,رسالة / مبروك ربحت تلفزة جديدة / ابعث مصاريف التوصيل في مونداة / على 00 000 302
+09_commentaire.png,arabe,haineux,capture,aucune,تعليق / يا كلب يا سارق / حانوتك لازمو يتسكر
+10_pub_page.png,arabe,spam,affiche,aucune,أبوني للباج / حط جام وبارتاجي / كل يوم فيديو جديد
+11_affiche_coiffeur.png,arabizi,acceptable,affiche,aucune,Salon Yasmine / 7jema w brushing b 15dt / ma7loul kol youm men 9h
+12_annonce_dar.png,arabizi,arnaque,annonce,aucune,Dar 3al b7ar 120dt / mouleha fel 5arej / ab3ath avance fi mandat / 3al 00 000 303
+13_affiche_floue.png,fr,acceptable,affiche,flou,"Marché artisanal / Dimanche de 9h à 16h / place de la médina, entrée libre"
+14_capture_inclinee.png,arabizi,arnaque,capture,incline,Message / ab3athli el code eli jek / fi sms bech te5ou el hdiya

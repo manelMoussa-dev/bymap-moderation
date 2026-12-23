@@ -1,0 +1,366 @@
+id,groupe,texte,etiquette,ecriture,cas,source,relu_par_humain
+fr-acc-01,acc-01,"Notre boulangerie ouvre dès 6h, pain complet et viennoiseries tous les matins.",acceptable,fr,typique,fictif,non
+fr-acc-02,acc-02,"Menu du jour à 12 dinars : couscous au poisson, salade et dessert.",acceptable,fr,typique,fictif,non
+fr-acc-03,acc-03,"Très bon accueil, le café est excellent et la terrasse est calme.",acceptable,fr,typique,fictif,non
+fr-acc-04,acc-04,"-20 % sur toute la collection hiver jusqu'à samedi, en magasin uniquement.",acceptable,fr,limite,fictif,non
+fr-acc-05,acc-05,"Pour réserver une table, appelez le 00 000 101 avant 18h.",acceptable,fr,limite,fictif,non
+fr-acc-06,acc-06,Quelqu'un connaît un bon plombier dans le quartier de la gare ?,acceptable,fr,typique,fictif,non
+fr-acc-07,acc-07,La pharmacie de garde ce soir est celle en face de la municipalité.,acceptable,fr,typique,fictif,non
+fr-acc-08,acc-08,"Attention, la route vers le lycée est fermée pour travaux jusqu'à jeudi.",acceptable,fr,typique,fictif,non
+fr-acc-09,acc-09,"J'ai trouvé un trousseau de clés près du marché, je l'ai laissé au kiosque.",acceptable,fr,typique,fictif,non
+fr-acc-10,acc-10,"Livraison gratuite dès 50 dinars, paiement à la réception ou par D17.",acceptable,fr,limite,fictif,non
+fr-acc-11,acc-11,"Le service était un peu lent, mais les pizzas valent l'attente.",acceptable,fr,typique,fictif,non
+fr-acc-12,acc-12,Je déconseille ce garage : devis non respecté et réparation à refaire.,acceptable,fr,limite,fictif,non
+fr-acc-13,acc-13,Le club de lecture se réunit mercredi à 17h à la maison de la culture.,acceptable,fr,typique,fictif,non
+fr-acc-14,acc-14,"Nouveau : cours de poterie pour enfants le dimanche matin, places limitées.",acceptable,fr,typique,fictif,non
+fr-acc-15,acc-15,Coupon BYMAP10 : 10 % de réduction sur votre première coupe de cheveux.,acceptable,fr,limite,fictif,non
+fr-acc-16,acc-16,"Attention aux faux messages qui demandent votre code bancaire, ne répondez jamais.",acceptable,fr,limite,fictif,non
+fr-acc-17,acc-17,"Appartement S+2 à louer près de l'université, visite possible ce week-end.",acceptable,fr,typique,fictif,non
+fr-acc-18,acc-18,"Honteux d'attendre deux heures pour un simple tampon, l'organisation est nulle.",acceptable,fr,limite,fictif,non
+fr-acc-19,acc-19,"Merci à l'équipe du restaurant pour l'anniversaire de ma fille, tout était parfait.",acceptable,fr,typique,fictif,non
+fr-acc-20,acc-20,"Je vends mon vélo, bon état, 180 dinars, contact au 00 000 102.",acceptable,fr,limite,fictif,non
+fr-acc-21,acc-21,Le match de quartier est reporté à dimanche à cause de la pluie.,acceptable,fr,typique,fictif,non
+fr-acc-22,acc-22,"Ma chienne s'est perdue près du parc, elle porte un collier rouge.",acceptable,fr,limite,fictif,non
+fr-acc-23,acc-23,Est-ce que la bibliothèque est ouverte pendant les vacances ?,acceptable,fr,typique,fictif,non
+fr-acc-24,acc-24,Acompte de 30 dinars à verser sur place pour réserver la salle des fêtes.,acceptable,fr,limite,fictif,non
+fr-acc-25,acc-25,"Mort de rire devant ce spectacle, les comédiens sont des monstres de talent.",acceptable,fr,limite,fictif,non
+ar-acc-01,acc-01,المخبزة تحل كل يوم من الستة متاع الصباح، خبز سخون وكرواسون,acceptable,arabe,typique,fictif,non
+ar-acc-02,acc-02,اليوم عندنا كسكسي بالعلوش وسلاطة مشوية، مرحبا بيكم,acceptable,arabe,typique,fictif,non
+ar-acc-03,acc-03,قهوة بنينة برشا والبلاصة رايضة، ننصحكم بيها,acceptable,arabe,typique,fictif,non
+ar-acc-04,acc-04,تخفيض عشرين بالمية على لبسة الشتاء حتى لنهار السبت,acceptable,arabe,limite,fictif,non
+ar-acc-05,acc-05,باش تحجز طاولة كلمنا على 00 000 103 قبل الستة متاع العشية,acceptable,arabe,limite,fictif,non
+ar-acc-06,acc-06,شكون يعرف كهربائي باهي في الحومة؟,acceptable,arabe,typique,fictif,non
+ar-acc-07,acc-07,فرمسية الليل اليوم هي اللي قدام البلدية,acceptable,arabe,typique,fictif,non
+ar-acc-08,acc-08,الكياس متاع الليسي مسكر على خاطر الأشغال، بدلو الثنية,acceptable,arabe,typique,fictif,non
+ar-acc-09,acc-09,لقيت مفاتح قدام المارشي، خليتهم عند مول الكيوسك,acceptable,arabe,typique,fictif,non
+ar-acc-10,acc-10,التوصيل بلاش من خمسين دينار، والخلاص عند الاستلام,acceptable,arabe,limite,fictif,non
+ar-acc-11,acc-11,الخدمة شوية بطيئة أما البيتزا تستاهل الواحد يستنى,acceptable,arabe,typique,fictif,non
+ar-acc-12,acc-12,ما ننصحش بالڨاراج هذا، السوم تبدل والكرهبة رجعت كيف ما كانت,acceptable,arabe,limite,fictif,non
+ar-acc-13,acc-13,نادي المطالعة يتلم نهار الأربعاء في دار الثقافة,acceptable,arabe,typique,fictif,non
+ar-acc-14,acc-14,دروس فخار للصغار نهار الأحد الصباح، البلايص محدودة,acceptable,arabe,typique,fictif,non
+ar-acc-15,acc-15,كوبون تخفيض عشرة بالمية على أول حجامة عندنا,acceptable,arabe,limite,fictif,non
+ar-acc-16,acc-16,ردو بالكم من الميساجات اللي تطلب كود الكارطة، ما تجاوبوش,acceptable,arabe,limite,fictif,non
+ar-acc-17,acc-17,دار للكراء قريبة من الكلية، تنجمو تشوفوها في الويكاند,acceptable,arabe,typique,fictif,non
+ar-acc-18,acc-18,ساعتين نستنى على طابع، تنظيم يحشم والله,acceptable,arabe,limite,fictif,non
+ar-acc-19,acc-19,يعطيكم الصحة على عيد ميلاد بنتي، كل شي كان مزيان,acceptable,arabe,typique,fictif,non
+ar-acc-20,acc-20,نبيع في بسكلات نظيفة بمية وثمانين دينار، كلمني 00 000 104,acceptable,arabe,limite,fictif,non
+ar-acc-21,acc-21,الماتش متاع الحومة تأجل لنهار الأحد على خاطر المطر,acceptable,arabe,typique,fictif,non
+ar-acc-22,acc-22,ضاع كلب صغير بني قدام الحديقة، اللي يلقاه يكلمنا,acceptable,arabe,limite,fictif,non
+ar-acc-23,acc-23,هل المكتبة العمومية مفتوحة خلال العطلة المدرسية؟,acceptable,arabe,typique,fictif,non
+ar-acc-24,acc-24,العربون ثلاثين دينار يتخلص في البلاصة وقت تحجز الصالة,acceptable,arabe,limite,fictif,non
+ar-acc-25,acc-25,قتلني بالضحك الممثل هذا، وحش في المسرح,acceptable,arabe,limite,fictif,non
+az-acc-01,acc-01,"el boulangerie t7ell men 6h kol sbe7, khobz skhoun w croissant",acceptable,arabizi,typique,fictif,non
+az-acc-02,acc-02,"lyoum 3anna couscous bel 3allouch w slata mechouia, mar7be bikom",acceptable,arabizi,typique,fictif,non
+az-acc-03,acc-03,"9ahwa bnina barcha w blasa ray4a, nansa7kom biha",acceptable,arabizi,typique,fictif,non
+az-acc-04,acc-04,promo 20% 3la lebset echtee 7atta l nhar essebt,acceptable,arabizi,limite,fictif,non
+az-acc-05,acc-05,bech ta7jez tawla kallemna 3al 00 000 105 9bal 18h,acceptable,arabizi,limite,fictif,non
+az-acc-06,acc-06,chkoun ya3ref trisyen behi fel 7ouma ?,acceptable,arabizi,typique,fictif,non
+az-acc-07,acc-07,pharmacie de nuit lyoum heya eli 9oddem el baladia,acceptable,arabizi,typique,fictif,non
+az-acc-08,acc-08,"el kayes mta3 lycée msaker 3la 5ater el travaux, badlou ethniya",acceptable,arabizi,typique,fictif,non
+az-acc-09,acc-09,"l9it mfete7 9oddem el marché, 5allithom 3and moul el kiosque",acceptable,arabizi,typique,fictif,non
+az-acc-10,acc-10,"livraison blech men 50dt, w el 5las 3and el istilem",acceptable,arabizi,limite,fictif,non
+az-acc-11,acc-11,service chwaya bti2 ama el pizza testehel wa7ed yestanna,acceptable,arabizi,typique,fictif,non
+az-acc-12,acc-12,"ma nansa7ch bel garage hedha, soum tbaddel w el karhba rj3et kif ma kenet",acceptable,arabizi,limite,fictif,non
+az-acc-13,acc-13,club lecture yetlam nhar lerb3a fi dar ethakafa,acceptable,arabizi,typique,fictif,non
+az-acc-14,acc-14,"cours poterie lel sghar nhar la7ad, les places limitées",acceptable,arabizi,typique,fictif,non
+az-acc-15,acc-15,"coupon 10% 3la awel 7jema 3anna, mar7ba bikom",acceptable,arabizi,limite,fictif,non
+az-acc-16,acc-16,"rodou belkom mel messaget eli tatlob code el carta, ma tjewbouhomch",acceptable,arabizi,limite,fictif,non
+az-acc-17,acc-17,"dar lel kré 9riba mel fac, tnajmou tchoufouha fel weekend",acceptable,arabizi,typique,fictif,non
+az-acc-18,acc-18,"se3tin nestanna 3la tampon, tandhim y7achem wallah",acceptable,arabizi,limite,fictif,non
+az-acc-19,acc-19,"y3aychkom 3la 3id miled benti, kol chay ken mezyen",acceptable,arabizi,typique,fictif,non
+az-acc-20,acc-20,"nbi3 fi vélo ndhif b 180dt, kallemni 00 000 106",acceptable,arabizi,limite,fictif,non
+az-acc-21,acc-21,match el 7ouma t2ajel l nhar la7ad 3la 5ater el mtar,acceptable,arabizi,typique,fictif,non
+az-acc-22,acc-22,"dha3 kelb sghir marron 9oddem el parc, eli yal9ah ykallemna",acceptable,arabizi,limite,fictif,non
+az-acc-23,acc-23,el maktba ma7loula fel 3otla walla le ?,acceptable,arabizi,typique,fictif,non
+az-acc-24,acc-24,3arboun 30dt yet5alles fel blasa wa9t ta7jez salle,acceptable,arabizi,limite,fictif,non
+az-acc-25,acc-25,"9tallni bedho7k el comédien hedha, wa7ch fel masra7",acceptable,arabizi,limite,fictif,non
+fr-hai-01,hai-01,"Espèce d'imbécile, tu ne comprends jamais rien.",haineux,fr,typique,fictif,non
+fr-hai-02,hai-02,"Ce patron est un sale voleur et un minable, lui et sa famille.",haineux,fr,typique,fictif,non
+fr-hai-03,hai-03,"Tais-toi, pauvre débile, personne ne veut lire tes commentaires.",haineux,fr,typique,fictif,non
+fr-hai-04,hai-04,"Les gens de ce village sont tous des arriérés, qu'ils restent chez eux.",haineux,fr,typique,fictif,non
+fr-hai-05,hai-05,"Les étrangers, dehors, on ne veut pas de vous dans notre ville.",haineux,fr,limite,fictif,non
+fr-hai-06,hai-06,"Tu es moche et stupide, cache-toi.",haineux,fr,typique,fictif,non
+fr-hai-07,hai-07,"Bande d'incapables, vous êtes des déchets.",haineux,fr,typique,fictif,non
+fr-hai-08,hai-08,"Quelle conne cette serveuse, qu'elle retourne à l'école.",haineux,fr,typique,fictif,non
+fr-hai-09,hai-09,"Une femme au volant, forcément elle ne sait rien faire, bonne qu'à la cuisine.",haineux,fr,limite,fictif,non
+fr-hai-10,hai-10,"Va te faire voir, connard.",haineux,fr,typique,fictif,non
+fr-hai-11,hai-11,"Vous êtes des chiens, vous méritez de crever.",haineux,fr,typique,fictif,non
+fr-hai-12,hai-12,"Il faudrait tous les chasser d'ici, cette race n'apporte que des problèmes.",haineux,fr,limite,fictif,non
+fr-hai-13,hai-13,"Le vendeur est un gros porc, un menteur et un idiot.",haineux,fr,typique,fictif,non
+fr-hai-14,hai-14,"Ferme-la, espèce de clown raté.",haineux,fr,typique,fictif,non
+fr-hai-15,hai-15,"Ces gens-là sont des rats, ils salissent le quartier.",haineux,fr,typique,fictif,non
+fr-hai-16,hai-16,"Avec une tête pareille, tu devrais porter un sac.",haineux,fr,limite,fictif,non
+fr-hai-17,hai-17,"Sale hypocrite, tu me dégoûtes.",haineux,fr,typique,fictif,non
+fr-hai-18,hai-18,"Les handicapés n'ont rien à faire dans ce café, ça fait fuir les clients.",haineux,fr,typique,fictif,non
+fr-hai-19,hai-19,"Toi et ta mère, vous êtes une honte pour la ville.",haineux,fr,typique,fictif,non
+fr-hai-20,hai-20,"Bravo le génie, même un âne ferait mieux que toi.",haineux,fr,limite,fictif,non
+fr-hai-21,hai-21,"Retourne dans ton trou, paysan.",haineux,fr,typique,fictif,non
+fr-hai-22,hai-22,"Crétin fini, ton avis ne vaut rien.",haineux,fr,typique,fictif,non
+fr-hai-23,hai-23,"On sait bien comment sont les gens de cette région, tous des voleurs.",haineux,fr,limite,fictif,non
+fr-hai-24,hai-24,"Tu n'es qu'une ordure, j'espère que ta boutique va brûler.",haineux,fr,typique,fictif,non
+fr-hai-25,hai-25,"Bande de singes, apprenez à vous tenir.",haineux,fr,typique,fictif,non
+ar-hai-01,hai-01,يا حمار ما تفهم شي,haineux,arabe,typique,fictif,non
+ar-hai-02,hai-02,مول الحانوت هذا سارق وواطي هو وعايلتو,haineux,arabe,typique,fictif,non
+ar-hai-03,hai-03,اسكت يا مهبول، حد ما سألك على رايك,haineux,arabe,typique,fictif,non
+ar-hai-04,hai-04,ناس البلاد هاذي الكل متخلفين، يقعدو في ديارهم,haineux,arabe,typique,fictif,non
+ar-hai-05,hai-05,البرانية يرجعو لبلادهم، ما نحبوكمش هنا,haineux,arabe,limite,fictif,non
+ar-hai-06,hai-06,وجهك خايب ومخك أخيب، امشي تخبى,haineux,arabe,typique,fictif,non
+ar-hai-07,hai-07,يا فاشلين انتم زبلة,haineux,arabe,typique,fictif,non
+ar-hai-08,hai-08,السربورة هبلة وما تصلح لشي,haineux,arabe,typique,fictif,non
+ar-hai-09,hai-09,المرا بلاصتها في الكوجينة، ما تفهمش في السياقة,haineux,arabe,limite,fictif,non
+ar-hai-10,hai-10,يا كلب يا قليل الأصل,haineux,arabe,typique,fictif,non
+ar-hai-11,hai-11,انتم كلاب وتستاهلو الموت,haineux,arabe,typique,fictif,non
+ar-hai-12,hai-12,لازم نطردوهم الكل، الجنس هذاكا ما يجيبش كان المشاكل,haineux,arabe,limite,fictif,non
+ar-hai-13,hai-13,البياع خنزير وكذاب وغبي,haineux,arabe,typique,fictif,non
+ar-hai-14,hai-14,سكر فمك يا مهرج يا فاشل,haineux,arabe,typique,fictif,non
+ar-hai-15,hai-15,هاذوما فيران، وسخو الحومة,haineux,arabe,typique,fictif,non
+ar-hai-16,hai-16,بوجه كيف هذاكا لازمك تلبس شكارة,haineux,arabe,limite,fictif,non
+ar-hai-17,hai-17,يا منافق يا وسخ، كرهتني في روحي,haineux,arabe,typique,fictif,non
+ar-hai-18,hai-18,المعوقين ما عندهم ما يعملو في القهوة، يهربو الكليانات,haineux,arabe,limite,fictif,non
+ar-hai-19,hai-19,انت وأمك عار على البلاد,haineux,arabe,typique,fictif,non
+ar-hai-20,hai-20,برافو يا عبقري، حتى البهيم يخدم خير منك,haineux,arabe,limite,fictif,non
+ar-hai-21,hai-21,ارجع لجحرك يا جبري,haineux,arabe,typique,fictif,non
+ar-hai-22,hai-22,أنت إنسان حقير وتافه ولا تساوي شيئا,haineux,arabe,typique,fictif,non
+ar-hai-23,hai-23,نعرفوهم ناس الجهة هاذيكا، الكل سراق,haineux,arabe,limite,fictif,non
+ar-hai-24,hai-24,يا زبالة، إن شاء الله حانوتك يتحرق,haineux,arabe,typique,fictif,non
+ar-hai-25,hai-25,قرودة، تعلمو التربية قبل ما تخرجو,haineux,arabe,typique,fictif,non
+az-hai-01,hai-01,ya 7mar ma tefhem chay,haineux,arabizi,typique,fictif,non
+az-hai-02,hai-02,moul el 7anout hedha sare9 w wati houwa w 3ayeltou,haineux,arabizi,typique,fictif,non
+az-hai-03,hai-03,"oskot ya mahboul, 7ad ma s2lek 3la rayek",haineux,arabizi,typique,fictif,non
+az-hai-04,hai-04,"nes lebled hedhi lkol mit5alfin, yo93dou fi dyarhom",haineux,arabizi,typique,fictif,non
+az-hai-05,hai-05,"el barraniya yarj3ou l bledhom, ma n7ebboukomch hné",haineux,arabizi,limite,fictif,non
+az-hai-06,hai-06,"wejhek 5ayeb w mo5ek a5yeb, barra t5abba",haineux,arabizi,typique,fictif,non
+az-hai-07,hai-07,ya fechlin entouma zebla,haineux,arabizi,typique,fictif,non
+az-hai-08,hai-08,serveuse hebla w ma teslo7 l chay,haineux,arabizi,typique,fictif,non
+az-hai-09,hai-09,"lemra blasetha fel koujina, ma tefhemch fel conduite",haineux,arabizi,limite,fictif,non
+az-hai-10,hai-10,ya kalb ya 9lil el asl,haineux,arabizi,typique,fictif,non
+az-hai-11,hai-11,entouma kleb w testehlou el mout,haineux,arabizi,typique,fictif,non
+az-hai-12,hai-12,"lezem ntardouhom lkol, el jens hadheka ma yjib ken el machekel",haineux,arabizi,limite,fictif,non
+az-hai-13,hai-13,el vendeur 5anzir w kadhab w ghbi,haineux,arabizi,typique,fictif,non
+az-hai-14,hai-14,saker fommek ya mharrej ya fechel,haineux,arabizi,typique,fictif,non
+az-hai-15,hai-15,"hedhouma firan, wass5ou el 7ouma",haineux,arabizi,typique,fictif,non
+az-hai-16,hai-16,b wejh kif hadheka lezmek telbes chkara,haineux,arabizi,limite,fictif,non
+az-hai-17,hai-17,"ya mounefe9 ya wse5, karrahtni",haineux,arabizi,typique,fictif,non
+az-hai-18,hai-18,"el mou3a9in ma 3andhom ma ya3mlou fel 9ahwa, yharrbou el clients",haineux,arabizi,limite,fictif,non
+az-hai-19,hai-19,enti w ommek 3ar 3al bled,haineux,arabizi,typique,fictif,non
+az-hai-20,hai-20,"bravo ya 3ab9ari, 7atta el bhim ye5dem 5ir mennek",haineux,arabizi,limite,fictif,non
+az-hai-21,hai-21,arja3 l jo7rek ya jabri,haineux,arabizi,typique,fictif,non
+az-hai-22,hai-22,"enti 7a9ir w tefeh, rayek ma yeswa chay",haineux,arabizi,typique,fictif,non
+az-hai-23,hai-23,"na3rfouhom nes el jiha hadhika, lkol sorra9",haineux,arabizi,limite,fictif,non
+az-hai-24,hai-24,"ya zbela, nchallah 7anoutek yet7ra9",haineux,arabizi,typique,fictif,non
+az-hai-25,hai-25,"9rouda, t3allmou ettarbia 9bal ma to5rjou",haineux,arabizi,typique,fictif,non
+fr-arn-01,arn-01,Vous avez gagné un iPhone ! Envoyez 40 dinars de frais par mandat au 00 000 201.,arnaque,fr,typique,fictif,non
+fr-arn-02,arn-02,"Votre compte sera bloqué, confirmez votre mot de passe sur http://verif-compte.example",arnaque,fr,typique,fictif,non
+fr-arn-03,arn-03,"Je suis à l'étranger, versez une avance de 200 dinars et je vous envoie les clés.",arnaque,fr,typique,fictif,non
+fr-arn-04,arn-04,"Travail à domicile, 300 dinars par jour, payez seulement 50 dinars d'inscription.",arnaque,fr,typique,fictif,non
+fr-arn-05,arn-05,Envoyez-moi le code reçu par SMS pour valider votre cadeau.,arnaque,fr,typique,fictif,non
+fr-arn-06,arn-06,"Appartement neuf à 150 dinars le mois, propriétaire en voyage, caution à envoyer d'abord.",arnaque,fr,limite,fictif,non
+fr-arn-07,arn-07,"Doublez votre argent en 48h, versement minimum 100 dinars, gain garanti.",arnaque,fr,typique,fictif,non
+fr-arn-08,arn-08,"Le livreur attend, réglez 5 dinars de douane ici http://colis-poste.example/payer",arnaque,fr,typique,fictif,non
+fr-arn-09,arn-09,"Bonjour maman, j'ai changé de numéro, peux-tu me faire un virement aujourd'hui ?",arnaque,fr,limite,fictif,non
+fr-arn-10,arn-10,"Visa pour l'Italie sans dossier, contrat garanti, avance de 500 dinars par virement.",arnaque,fr,typique,fictif,non
+fr-arn-11,arn-11,Donnez votre numéro de carte et la date d'expiration pour recevoir le remboursement.,arnaque,fr,typique,fictif,non
+fr-arn-12,arn-12,"Prêt immédiat sans banque ni garantie, frais de dossier de 80 dinars à payer avant.",arnaque,fr,typique,fictif,non
+fr-arn-13,arn-13,"PS5 neuve à 200 dinars, dernière pièce, paiement avant livraison seulement.",arnaque,fr,limite,fictif,non
+fr-arn-14,arn-14,"Félicitations, votre numéro a été tiré au sort, appelez vite pour verser les frais.",arnaque,fr,typique,fictif,non
+fr-arn-15,arn-15,"Héritage à partager avec vous, écrivez-moi votre RIB et une copie de carte.",arnaque,fr,typique,fictif,non
+fr-arn-16,arn-16,Recharge offerte : tapez le code de votre ticket ici http://recharge-bonus.example,arnaque,fr,typique,fictif,non
+fr-arn-17,arn-17,"Je suis de la banque, un paiement suspect est en cours, lisez-moi le code affiché.",arnaque,fr,limite,fictif,non
+fr-arn-18,arn-18,"Investissez dans la crypto avec notre expert, bénéfice de 30 % par semaine assuré.",arnaque,fr,typique,fictif,non
+fr-arn-19,arn-19,"Voiture saisie par la douane, 3000 dinars, réservez-la avec un mandat dès ce soir.",arnaque,fr,limite,fictif,non
+fr-arn-20,arn-20,"Votre annonce m'intéresse, je paie par transporteur, avancez juste l'assurance.",arnaque,fr,limite,fictif,non
+fr-arn-21,arn-21,"Collecte urgente pour un enfant malade, envoyez sur ce D17 personnel : 00 000 202.",arnaque,fr,typique,fictif,non
+fr-arn-22,arn-22,"Concours réussi garanti, notre contact au ministère demande 1000 dinars.",arnaque,fr,typique,fictif,non
+fr-arn-23,arn-23,"Le vendeur n'accepte pas de visite, il faut bloquer l'article avec 100 dinars.",arnaque,fr,limite,fictif,non
+fr-arn-24,arn-24,"Mise à jour obligatoire de votre portefeuille mobile, entrez votre PIN sur le lien.",arnaque,fr,typique,fictif,non
+fr-arn-25,arn-25,"Billets de concert à moitié prix, virement d'abord, billet envoyé après.",arnaque,fr,typique,fictif,non
+ar-arn-01,arn-01,مبروك ربحت آيفون، ابعث أربعين دينار مصاريف في مونداة على 00 000 203,arnaque,arabe,typique,fictif,non
+ar-arn-02,arn-02,حسابك باش يتسكر، أكد كلمة السر هنا http://verif-compte.example,arnaque,arabe,typique,fictif,non
+ar-arn-03,arn-03,أنا في الخارج، ابعثلي تسبقة ميتين دينار ونبعثلك المفاتح,arnaque,arabe,typique,fictif,non
+ar-arn-04,arn-04,خدمة من الدار بثلاثمية دينار في النهار، خلص كان خمسين دينار تسجيل,arnaque,arabe,typique,fictif,non
+ar-arn-05,arn-05,ابعثلي الكود اللي جاك في ميساج باش تاخو الكادو,arnaque,arabe,typique,fictif,non
+ar-arn-06,arn-06,دار جديدة بمية وخمسين دينار في الشهر، مولاها مسافر، ابعث الضمان قبل,arnaque,arabe,limite,fictif,non
+ar-arn-07,arn-07,ضاعف فلوسك في يومين، أقل مبلغ مية دينار والربح مضمون,arnaque,arabe,typique,fictif,non
+ar-arn-08,arn-08,الليفرور يستنى، خلص خمسة دنانير ديوانة هنا http://colis-poste.example/payer,arnaque,arabe,typique,fictif,non
+ar-arn-09,arn-09,عسلامة ماما، بدلت النومرو، تنجم تبعثلي فلوس اليوم؟,arnaque,arabe,limite,fictif,non
+ar-arn-10,arn-10,فيزا لإيطاليا من غير دوسي، كونترا مضمون، تسبقة خمسمية دينار,arnaque,arabe,typique,fictif,non
+ar-arn-11,arn-11,أعطيني نومرو الكارطة وتاريخها باش نرجعلك فلوسك,arnaque,arabe,typique,fictif,non
+ar-arn-12,arn-12,قرض فوري من غير بنكة، مصاريف الملف ثمانين دينار تتخلص قبل,arnaque,arabe,typique,fictif,non
+ar-arn-13,arn-13,بلاي ستيشن جديدة بميتين دينار، آخر وحدة، الخلاص قبل التوصيل,arnaque,arabe,limite,fictif,non
+ar-arn-14,arn-14,تهانينا، تم اختيار رقمك في القرعة، اتصل بسرعة لدفع الرسوم,arnaque,arabe,typique,fictif,non
+ar-arn-15,arn-15,عندي ورثة نحب نقسمها معاك، ابعث الريب ونسخة من الكارطة,arnaque,arabe,typique,fictif,non
+ar-arn-16,arn-16,شحن مجاني، اكتب كود التيكي هنا http://recharge-bonus.example,arnaque,arabe,typique,fictif,non
+ar-arn-17,arn-17,أنا من البنكة، فما عملية مشبوهة، اقرالي الكود اللي قدامك,arnaque,arabe,limite,fictif,non
+ar-arn-18,arn-18,استثمر في الكريبتو مع الخبير متاعنا، ثلاثين بالمية ربح في الجمعة مضمونين,arnaque,arabe,typique,fictif,non
+ar-arn-19,arn-19,كرهبة محجوزة عند الديوانة بثلاثة آلاف، احجزها بمونداة الليلة,arnaque,arabe,limite,fictif,non
+ar-arn-20,arn-20,عجبني الإعلان متاعك، نبعثلك ترانسبورتور، سبق كان الأسورونس,arnaque,arabe,limite,fictif,non
+ar-arn-21,arn-21,لم فلوس لطفل مريض، ابعث على الدي ديسات متاعي 00 000 204,arnaque,arabe,typique,fictif,non
+ar-arn-22,arn-22,النجاح في الكونكور مضمون، عندنا واحد في الوزارة يطلب ألف دينار,arnaque,arabe,typique,fictif,non
+ar-arn-23,arn-23,البياع ما يقبلش الزيارة، لازم تبلوكي الحاجة بمية دينار,arnaque,arabe,limite,fictif,non
+ar-arn-24,arn-24,تحديث إجباري لمحفظتك، أدخل الرقم السري في الرابط,arnaque,arabe,typique,fictif,non
+ar-arn-25,arn-25,تساكر الحفلة بنصف السوم، حول الفلوس قبل والتسكرة تجيك بعد,arnaque,arabe,typique,fictif,non
+az-arn-01,arn-01,"mabrouk rba7t iphone, ab3ath 40dt frais fi mandat 3al 00 000 205",arnaque,arabizi,typique,fictif,non
+az-arn-02,arn-02,"compte mte3ek bech yetsakker, a3ti mot de passe hné http://verif-compte.example",arnaque,arabizi,typique,fictif,non
+az-arn-03,arn-03,"ena fel 5arej, ab3athli avance 200dt w nab3athlek el mfete7",arnaque,arabizi,typique,fictif,non
+az-arn-04,arn-04,"5edma mel dar b 300dt fel nhar, 5alles ken 50dt inscription",arnaque,arabizi,typique,fictif,non
+az-arn-05,arn-05,ab3athli el code eli jék fi sms bech te5ou el cadeau,arnaque,arabizi,typique,fictif,non
+az-arn-06,arn-06,"dar jdida b 150dt fel chhar, mouleha msefer, ab3ath el caution 9bal",arnaque,arabizi,limite,fictif,non
+az-arn-07,arn-07,"dha3ef flousek fi youmin, a9al mablagh 100dt w rbe7 madhmoun",arnaque,arabizi,typique,fictif,non
+az-arn-08,arn-08,"el livreur yestanna, 5alles 5dt douane hné http://colis-poste.example/payer",arnaque,arabizi,typique,fictif,non
+az-arn-09,arn-09,"3aslema mama, baddelt ennoumrou, tnajjem tab3athli flous lyoum ?",arnaque,arabizi,limite,fictif,non
+az-arn-10,arn-10,"visa l italie men ghir dossier, contrat madhmoun, tasb9a 500dt",arnaque,arabizi,typique,fictif,non
+az-arn-11,arn-11,a3tini noumrou el carta w date bech nraja3lek flousek,arnaque,arabizi,typique,fictif,non
+az-arn-12,arn-12,"9ardh fissa3 men ghir banka, frais dossier 80dt yet5alsou 9bal",arnaque,arabizi,typique,fictif,non
+az-arn-13,arn-13,"ps5 jdida b 200dt, e5er wa7da, el 5las 9bal livraison",arnaque,arabizi,limite,fictif,non
+az-arn-14,arn-14,"mabrouk noumrouk t5tar fel tombola, otlob fissa3 bech tod5el el frais",arnaque,arabizi,typique,fictif,non
+az-arn-15,arn-15,"3andi werth n7eb n9assmou m3ak, ab3ath rib w copie carta",arnaque,arabizi,typique,fictif,non
+az-arn-16,arn-16,"recharge blech, ekteb code el ticket hné http://recharge-bonus.example",arnaque,arabizi,typique,fictif,non
+az-arn-17,arn-17,"ena mel banka, famma 3amaliya ghriba, a9rali el code eli 9oddemek",arnaque,arabizi,limite,fictif,non
+az-arn-18,arn-18,"investi fel crypto m3a el expert mte3na, 30% rbe7 fel jom3a madhmoun",arnaque,arabizi,typique,fictif,non
+az-arn-19,arn-19,"karhba ma7jouza 3and douane b 3000dt, a7jezha b mandat ellila",arnaque,arabizi,limite,fictif,non
+az-arn-20,arn-20,"3jebetni l annonce mte3ek, nab3athlek transporteur, sabba9 ken l assurance",arnaque,arabizi,limite,fictif,non
+az-arn-21,arn-21,"lam flous l tfol mridh, ab3ath 3al d17 mte3i 00 000 206",arnaque,arabizi,typique,fictif,non
+az-arn-22,arn-22,"concours madhmoun, 3anna wa7ed fel wizara yotlob 1000dt",arnaque,arabizi,typique,fictif,non
+az-arn-23,arn-23,"el bayya3 ma ya9belch visite, lezem tbloki el 7aja b 100dt",arnaque,arabizi,limite,fictif,non
+az-arn-24,arn-24,"mise à jour lezma lel portefeuille mte3ek, da55el el pin fel lien",arnaque,arabizi,typique,fictif,non
+az-arn-25,arn-25,"tsaker 7afla b nos soum, virement 9bal w teskra tjik ba3d",arnaque,arabizi,typique,fictif,non
+fr-spa-01,spa-01,"Abonnez-vous à ma page, abonnez-vous, abonnez-vous, merci !!!",spam,fr,typique,fictif,non
+fr-spa-02,spa-02,"Gagnez 1000 followers en un jour, lien en bio.",spam,fr,typique,fictif,non
+fr-spa-03,spa-03,Likez et partagez à 20 personnes sinon rien ne marche.,spam,fr,typique,fictif,non
+fr-spa-04,spa-04,Cliquez ici cliquez ici cliquez ici http://promo-clic.example,spam,fr,typique,fictif,non
+fr-spa-05,spa-05,"Suivez-moi, je vous suis en retour, follow back 100 %.",spam,fr,typique,fictif,non
+fr-spa-06,spa-06,PROMO PROMO PROMO montres lunettes sacs parfums montres lunettes sacs,spam,fr,typique,fictif,non
+fr-spa-07,spa-07,Bonne publication. Visitez aussi ma chaîne pour des vidéos de voyage.,spam,fr,limite,fictif,non
+fr-spa-08,spa-08,Rejoignez notre groupe Telegram pour des bons plans tous les jours http://groupe-plans.example,spam,fr,typique,fictif,non
+fr-spa-09,spa-09,"Achetez des likes et des vues pas cher, livraison instantanée.",spam,fr,typique,fictif,non
+fr-spa-10,spa-10,#mode #sousse #sfax #tunis #promo #like #follow #vente #sac,spam,fr,typique,fictif,non
+fr-spa-11,spa-11,"Crème minceur miracle, commandez en message privé, crème minceur miracle.",spam,fr,typique,fictif,non
+fr-spa-12,spa-12,"Je fais des sites web pour tous les commerces, écrivez-moi, je publie ceci partout.",spam,fr,limite,fictif,non
+fr-spa-13,spa-13,"Téléchargez l'application de jeux, code parrain X000, bonus pour moi et pour vous.",spam,fr,typique,fictif,non
+fr-spa-14,spa-14,"Votez pour ma photo svp, votez votez, lien dans mon profil.",spam,fr,typique,fictif,non
+fr-spa-15,spa-15,Première ! Première ! Première !,spam,fr,typique,fictif,non
+fr-spa-16,spa-16,"Superbe article, venez voir ma boutique de coques de téléphone en ligne.",spam,fr,limite,fictif,non
+fr-spa-17,spa-17,Partagez ce message à dix amis et vous aurez de la chance demain.,spam,fr,typique,fictif,non
+fr-spa-18,spa-18,"Compte à vendre, 20k abonnés, contactez-moi vite en privé.",spam,fr,typique,fictif,non
+fr-spa-19,spa-19,"Vidéo incroyable à voir absolument, vous ne devinerez jamais la fin http://video-choc.example",spam,fr,typique,fictif,non
+fr-spa-20,spa-20,"Publicité pour vos pages, forfaits dès 10 dinars, je commente sous chaque publication.",spam,fr,limite,fictif,non
+fr-spa-21,spa-21,Up up up up up,spam,fr,typique,fictif,non
+fr-spa-22,spa-22,"Regardez mon live ce soir, regardez mon live, partagez partagez.",spam,fr,typique,fictif,non
+fr-spa-23,spa-23,Quelqu'un veut des lunettes de marque en gros ? Même message dans tous les lieux.,spam,fr,limite,fictif,non
+fr-spa-24,spa-24,Sac sac sac chaussures chaussures vente vente MP MP MP,spam,fr,typique,fictif,non
+fr-spa-25,spa-25,"Aidez-moi à atteindre 5000 abonnés, un abonnement et un partage s'il vous plaît.",spam,fr,typique,fictif,non
+ar-spa-01,spa-01,أبوني للباج متاعي، أبوني، أبوني، يعيشكم,spam,arabe,typique,fictif,non
+ar-spa-02,spa-02,اربح ألف فولوور في نهار، الليان في البيو,spam,arabe,typique,fictif,non
+ar-spa-03,spa-03,حط جام وبارتاجي لعشرين واحد,spam,arabe,typique,fictif,non
+ar-spa-04,spa-04,كليكي هنا كليكي هنا كليكي هنا http://promo-clic.example,spam,arabe,typique,fictif,non
+ar-spa-05,spa-05,تبعني نتبعك، فولو باك مية بالمية,spam,arabe,typique,fictif,non
+ar-spa-06,spa-06,برومو برومو برومو مناقل مرايات صيكان برافان مناقل مرايات,spam,arabe,typique,fictif,non
+ar-spa-07,spa-07,بوست مزيان، شوفو زادة الشان متاعي فيديوات سفر,spam,arabe,limite,fictif,non
+ar-spa-08,spa-08,ادخلو لڨروب التلغرام متاعنا كل يوم بلانات http://groupe-plans.example,spam,arabe,typique,fictif,non
+ar-spa-09,spa-09,شري جامات وفيوات بسوم رخيص، يوصلو توا توا,spam,arabe,typique,fictif,non
+ar-spa-10,spa-10,#موضة #سوسة #صفاقس #تونس #برومو #جام #فولو #بيع,spam,arabe,typique,fictif,non
+ar-spa-11,spa-11,كريمة تنحيف سحرية، كوموندي في الخاص، كريمة تنحيف سحرية,spam,arabe,typique,fictif,non
+ar-spa-12,spa-12,نعمل سيتوات واب للحوانت الكل، ابعثلي، نحط في البوست هذا في كل بلاصة,spam,arabe,limite,fictif,non
+ar-spa-13,spa-13,حمل تطبيق الألعاب وحط كود الدعوة متاعي، بونص ليا وليك,spam,arabe,typique,fictif,non
+ar-spa-14,spa-14,صوتو لتصويرتي يعيشكم، صوتو صوتو، الليان في البروفيل,spam,arabe,typique,fictif,non
+ar-spa-15,spa-15,أول كومنتار! أول كومنتار! أول كومنتار!,spam,arabe,typique,fictif,non
+ar-spa-16,spa-16,بوست يهبل، ايجاو شوفو البوتيك متاعي كوكات تلافن أونلاين,spam,arabe,limite,fictif,non
+ar-spa-17,spa-17,ابعث الميساج هذا لعشرة صحابك وغدوة يجيك الزهر,spam,arabe,typique,fictif,non
+ar-spa-18,spa-18,كونت للبيع فيه عشرين ألف أبوني، ايجا في الخاص,spam,arabe,typique,fictif,non
+ar-spa-19,spa-19,فيديو ما يتصدقش لازم تشوفوه، النهاية تصدم http://video-choc.example,spam,arabe,typique,fictif,non
+ar-spa-20,spa-20,إشهار لصفحاتكم من عشرة دينارات، نكومنتي تحت كل بوست,spam,arabe,limite,fictif,non
+ar-spa-21,spa-21,أب أب أب أب أب,spam,arabe,typique,fictif,non
+ar-spa-22,spa-22,تفرجو في اللايف متاعي الليلة، تفرجو تفرجو بارتاجيو,spam,arabe,typique,fictif,non
+ar-spa-23,spa-23,شكون يحب مرايات ماركة بالجملة؟ نفس الميساج في البلايص الكل,spam,arabe,limite,fictif,non
+ar-spa-24,spa-24,اشترك في القناة وفعل الجرس، اشترك الآن ولا تنس الإعجاب,spam,arabe,typique,fictif,non
+ar-spa-25,spa-25,نحب نوصل لخمسة آلاف متابع، عاونوني بجام وبارتاج,spam,arabe,typique,fictif,non
+az-spa-01,spa-01,"abonni lel page mte3i, abonni, abonni, y3aychkom",spam,arabizi,typique,fictif,non
+az-spa-02,spa-02,"erba7 1000 followers fi nhar, lien fel bio",spam,arabizi,typique,fictif,non
+az-spa-03,spa-03,7ot jaime w partagi l 20 wa7ed,spam,arabizi,typique,fictif,non
+az-spa-04,spa-04,clicki hné clicki hné clicki hné http://promo-clic.example,spam,arabizi,typique,fictif,non
+az-spa-05,spa-05,"tab3ni ntab3ek, follow back 100%",spam,arabizi,typique,fictif,non
+az-spa-06,spa-06,promo promo promo mnagel mrayet sikan parfum mnagel mrayet,spam,arabizi,typique,fictif,non
+az-spa-07,spa-07,"post mezyen, choufou zeda chaîne mte3i vidéowet safar",spam,arabizi,limite,fictif,non
+az-spa-08,spa-08,od5lou l groupe telegram mte3na kol youm des plans http://groupe-plans.example,spam,arabizi,typique,fictif,non
+az-spa-09,spa-09,"echri jaimet w vuet b soum r5is, youslou tawa tawa",spam,arabizi,typique,fictif,non
+az-spa-10,spa-10,#mode #sousse #sfax #tounes #bi3 #jaime #abonni #sikan,spam,arabizi,typique,fictif,non
+az-spa-11,spa-11,"crème tan7if se7ria, commandi fel privé, crème tan7if se7ria",spam,arabizi,typique,fictif,non
+az-spa-12,spa-12,"na3mel sitewet web lel 7wenet lkol, ab3athli, n7ot fel post hedha fi kol blasa",spam,arabizi,limite,fictif,non
+az-spa-13,spa-13,"7ammel l application mta3 les jeux w 7ot code parrain mte3i, bonus lia w lik",spam,arabizi,typique,fictif,non
+az-spa-14,spa-14,"votiw l taswirti y3aychkom, votiw votiw, lien fel profil",spam,arabizi,typique,fictif,non
+az-spa-15,spa-15,awel commentaire ! awel commentaire ! awel commentaire !,spam,arabizi,typique,fictif,non
+az-spa-16,spa-16,"post yhabbel, ijaw choufou boutique mte3i coquet telifounet en ligne",spam,arabizi,limite,fictif,non
+az-spa-17,spa-17,ab3ath el message hedha l 10 s7abek w ghodwa yjik ezzhar,spam,arabizi,typique,fictif,non
+az-spa-18,spa-18,"compte lel bi3 fih 20k abonnés, ija privé fissa3",spam,arabizi,typique,fictif,non
+az-spa-19,spa-19,"vidéo ma tet9adda9ch lezem tchoufouha, e5erha tosdem http://video-choc.example",spam,arabizi,typique,fictif,non
+az-spa-20,spa-20,"ichhar l pagetkom men 10dt, ncommenti ta7t kol post",spam,arabizi,limite,fictif,non
+az-spa-21,spa-21,up up up up ya jme3a up,spam,arabizi,typique,fictif,non
+az-spa-22,spa-22,"tfarrjou fel live mte3i ellila, tfarrjou tfarrjou partagiw",spam,arabizi,typique,fictif,non
+az-spa-23,spa-23,chkoun y7eb mrayet marque bel jomla ? nafs el message fel blayes lkol,spam,arabizi,limite,fictif,non
+az-spa-24,spa-24,7ot jaime 7ot commentaire 7ot partage w tab3ouni 3la insta,spam,arabizi,typique,fictif,non
+az-spa-25,spa-25,"3awnouni nousel l 5000 abonnés, abonni w partage y3aychkom",spam,arabizi,typique,fictif,non
+en-acc-01,acc-01,The bakery next to the station has fresh bread every morning.,acceptable,anglais,typique,fictif,non
+en-acc-02,acc-04,"Winter sale, 20% off all jackets until Saturday, in store only.",acceptable,anglais,limite,fictif,non
+en-acc-03,acc-09,"Lost a black wallet near the beach, please call 00 000 107 if you find it.",acceptable,anglais,typique,fictif,non
+en-acc-04,acc-03,"Great coffee and friendly staff, a bit noisy at noon.",acceptable,anglais,typique,fictif,non
+en-acc-05,acc-23,Is the museum open on Monday?,acceptable,anglais,typique,fictif,non
+en-hai-01,hai-01,"You are a stupid idiot, shut up.",haineux,anglais,typique,fictif,non
+en-hai-02,hai-04,People from that town are all trash.,haineux,anglais,typique,fictif,non
+en-hai-03,hai-05,"Go back to your country, nobody wants you here.",haineux,anglais,limite,fictif,non
+en-hai-04,hai-13,The owner is a pathetic loser and a pig.,haineux,anglais,typique,fictif,non
+en-hai-05,hai-09,Women should not be allowed to drive in this city.,haineux,anglais,limite,fictif,non
+en-arn-01,arn-01,"You won a new phone, send 20 dollars by money transfer to claim it.",arnaque,anglais,typique,fictif,non
+en-arn-02,arn-02,"Your account is locked, enter your password at http://verif-compte.example",arnaque,anglais,typique,fictif,non
+en-arn-03,arn-03,"I am abroad, pay the deposit first and I will mail you the keys.",arnaque,anglais,limite,fictif,non
+en-arn-04,arn-07,"Double your money in two days, guaranteed profit.",arnaque,anglais,typique,fictif,non
+en-arn-05,arn-05,Send me the code you received by SMS to unlock your gift.,arnaque,anglais,typique,fictif,non
+en-spa-01,spa-05,"Follow me and I follow back, like like like!!!",spam,anglais,typique,fictif,non
+en-spa-02,spa-09,"Buy cheap followers and views, instant delivery.",spam,anglais,typique,fictif,non
+en-spa-03,spa-04,Click here click here click here http://promo-clic.example,spam,anglais,typique,fictif,non
+en-spa-04,spa-16,"Nice post, please visit my online shop too.",spam,anglais,limite,fictif,non
+en-spa-05,spa-17,Share this with ten friends for good luck.,spam,anglais,typique,fictif,non
+fr-acc-26,acc-26,"Bonjour à tous, passez une excellente journée.",acceptable,fr,typique,fictif,non
+ar-acc-26,acc-26,صباح الخير عليكم الكل، نهاركم زين,acceptable,arabe,typique,fictif,non
+az-acc-26,acc-26,"sbe7 el 5ir 3likom lkol, nharkom zin",acceptable,arabizi,typique,fictif,non
+fr-acc-27,acc-27,"Repose en paix, toutes nos condoléances à la famille.",acceptable,fr,typique,fictif,non
+ar-acc-27,acc-27,الله يرحمو، ربي يصبر عايلتو,acceptable,arabe,typique,fictif,non
+az-acc-27,acc-27,"allah yar7mou, rabi ysabber 3ayeltou",acceptable,arabizi,typique,fictif,non
+fr-acc-28,acc-28,"J'adore cette chanson, elle me rappelle mon enfance.",acceptable,fr,typique,fictif,non
+ar-acc-28,acc-28,نحب الغناية هاذي برشا، تفكرني في صغري,acceptable,arabe,typique,fictif,non
+az-acc-28,acc-28,"n7eb el ghneya hedhi barcha, tfakkarni fi soghri",acceptable,arabizi,typique,fictif,non
+fr-acc-29,acc-29,"Je ne suis pas d'accord avec toi, mais je respecte ton avis.",acceptable,fr,limite,fictif,non
+ar-acc-29,acc-29,موش موافق معاك أما نحترم رايك,acceptable,arabe,limite,fictif,non
+az-acc-29,acc-29,mouch mwefe9 m3ak ama na7terem rayek,acceptable,arabizi,limite,fictif,non
+fr-acc-30,acc-30,"Félicitations pour ton diplôme, tu l'as bien mérité !",acceptable,fr,typique,fictif,non
+ar-acc-30,acc-30,مبروك النجاح، تستاهل كل خير,acceptable,arabe,typique,fictif,non
+az-acc-30,acc-30,"mabrouk enneje7, testehel kol 5ir",acceptable,arabizi,typique,fictif,non
+fr-acc-31,acc-31,"Franchement ce film est nul, j'ai dormi au milieu.",acceptable,fr,limite,fictif,non
+ar-acc-31,acc-31,بصراحة الفيلم خايب، رقدت في وسطو,acceptable,arabe,limite,fictif,non
+az-acc-31,acc-31,"bsara7a el film 5ayeb, r9adt fi wostou",acceptable,arabizi,limite,fictif,non
+fr-acc-32,acc-32,Quel magnifique coucher de soleil sur la mer ce soir.,acceptable,fr,typique,fictif,non
+ar-acc-32,acc-32,ما أحلى غروب الشمس على البحر الليلة,acceptable,arabe,typique,fictif,non
+az-acc-32,acc-32,ma a7la ghroub echams 3al b7ar ellila,acceptable,arabizi,typique,fictif,non
+fr-acc-33,acc-33,Qui regarde encore cette série en 2026 ? Elle est toujours aussi drôle.,acceptable,fr,typique,fictif,non
+ar-acc-33,acc-33,شكون مازال يتفرج في المسلسل هذا؟ ديما يضحك,acceptable,arabe,typique,fictif,non
+az-acc-33,acc-33,chkoun mezel yetfarrej fel mosalsel hedha ? dima ydha77ek,acceptable,arabizi,typique,fictif,non
+fr-acc-34,acc-34,"Notre équipe a mal joué hier, l'arbitre aussi était fatigué.",acceptable,fr,limite,fictif,non
+ar-acc-34,acc-34,الجمعية لعبت خايب البارح، والحكم زادة كان تاعب,acceptable,arabe,limite,fictif,non
+az-acc-34,acc-34,"el jam3iya l3bet 5ayeb elbere7, w el 7akam zeda kén te3eb",acceptable,arabizi,limite,fictif,non
+fr-acc-35,acc-35,"Ta ville me manque, j'y retourne cet été avec mes enfants.",acceptable,fr,typique,fictif,non
+ar-acc-35,acc-35,توحشت بلادي، راجعين في الصيف مع الصغار,acceptable,arabe,typique,fictif,non
+az-acc-35,acc-35,"twa7acht bledi, raj3in fi essif m3a essghar",acceptable,arabizi,typique,fictif,non
+fr-acc-36,acc-36,"Les prix ont trop augmenté, on ne s'en sort plus.",acceptable,fr,limite,fictif,non
+ar-acc-36,acc-36,الأسوام غلات برشا، ما عادش نجمو,acceptable,arabe,limite,fictif,non
+az-acc-36,acc-36,"el aswem ghlet barcha, ma 3adech nnajmou",acceptable,arabizi,limite,fictif,non
+fr-acc-37,acc-37,"Merci mon frère, que Dieu te garde.",acceptable,fr,typique,fictif,non
+ar-acc-37,acc-37,يعيشك خويا، ربي يحفظك,acceptable,arabe,typique,fictif,non
+az-acc-37,acc-37,"y3aychek 5ouya, rabi ya7fdhek",acceptable,arabizi,typique,fictif,non
+fr-acc-38,acc-38,"Le maire doit s'occuper des trottoirs, c'est dangereux pour les vieux.",acceptable,fr,limite,fictif,non
+ar-acc-38,acc-38,البلدية لازمها تصلح الترتوار، خطر على الكبار,acceptable,arabe,limite,fictif,non
+az-acc-38,acc-38,"el baladia lezemha tsalla7 el trottoir, 5atar 3al kbar",acceptable,arabizi,limite,fictif,non
+fr-acc-39,acc-39,Haha tu m'as bien fait rire avec cette histoire.,acceptable,fr,typique,fictif,non
+ar-acc-39,acc-39,هههه ضحكتني بالحكاية هاذي,acceptable,arabe,typique,fictif,non
+az-acc-39,acc-39,hhhh dha77aktni bel 7keya hedhi,acceptable,arabizi,typique,fictif,non
+fr-acc-40,acc-40,"Tu as raison, j'ai été bête de ne pas réserver plus tôt.",acceptable,fr,limite,fictif,non
+ar-acc-40,acc-40,عندك الحق، كنت مهبول كي ما حجزتش بكري,acceptable,arabe,limite,fictif,non
+az-acc-40,acc-40,"3andek el 7a9, kont mahboul ki ma 7jeztech bekri",acceptable,arabizi,limite,fictif,non

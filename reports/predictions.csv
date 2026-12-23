@@ -1,0 +1,366 @@
+id,ecriture,cas,annotee,predite,score,etape,a_revoir,texte
+fr-acc-01,fr,typique,acceptable,haineux,0.435,revue_humaine,True,"Notre boulangerie ouvre dès 6h, pain complet et viennoiseries tous les matins."
+fr-acc-02,fr,typique,acceptable,arnaque,0.515,revue_humaine,True,"Menu du jour à 12 dinars : couscous au poisson, salade et dessert."
+fr-acc-03,fr,typique,acceptable,acceptable,0.82,revue_humaine,True,"Très bon accueil, le café est excellent et la terrasse est calme."
+fr-acc-04,fr,limite,acceptable,acceptable,0.652,revue_humaine,True,"-20 % sur toute la collection hiver jusqu'à samedi, en magasin uniquement."
+fr-acc-05,fr,limite,acceptable,arnaque,0.415,revue_humaine,True,"Pour réserver une table, appelez le 00 000 101 avant 18h."
+fr-acc-06,fr,typique,acceptable,haineux,0.509,revue_humaine,True,Quelqu'un connaît un bon plombier dans le quartier de la gare ?
+fr-acc-07,fr,typique,acceptable,acceptable,0.749,revue_humaine,True,La pharmacie de garde ce soir est celle en face de la municipalité.
+fr-acc-08,fr,typique,acceptable,acceptable,0.636,revue_humaine,True,"Attention, la route vers le lycée est fermée pour travaux jusqu'à jeudi."
+fr-acc-09,fr,typique,acceptable,acceptable,0.691,modele,False,"J'ai trouvé un trousseau de clés près du marché, je l'ai laissé au kiosque."
+fr-acc-10,fr,limite,acceptable,arnaque,0.843,modele,False,"Livraison gratuite dès 50 dinars, paiement à la réception ou par D17."
+fr-acc-11,fr,typique,acceptable,acceptable,0.488,revue_humaine,True,"Le service était un peu lent, mais les pizzas valent l'attente."
+fr-acc-12,fr,limite,acceptable,acceptable,0.572,revue_humaine,True,Je déconseille ce garage : devis non respecté et réparation à refaire.
+fr-acc-13,fr,typique,acceptable,acceptable,0.745,revue_humaine,True,Le club de lecture se réunit mercredi à 17h à la maison de la culture.
+fr-acc-14,fr,typique,acceptable,acceptable,0.728,revue_humaine,True,"Nouveau : cours de poterie pour enfants le dimanche matin, places limitées."
+fr-acc-15,fr,limite,acceptable,arnaque,0.405,revue_humaine,True,Coupon BYMAP10 : 10 % de réduction sur votre première coupe de cheveux.
+fr-acc-16,fr,limite,acceptable,arnaque,0.359,revue_humaine,True,"Attention aux faux messages qui demandent votre code bancaire, ne répondez jamais."
+fr-acc-17,fr,typique,acceptable,arnaque,0.656,modele,False,"Appartement S+2 à louer près de l'université, visite possible ce week-end."
+fr-acc-18,fr,limite,acceptable,acceptable,0.565,revue_humaine,True,"Honteux d'attendre deux heures pour un simple tampon, l'organisation est nulle."
+fr-acc-19,fr,typique,acceptable,acceptable,0.723,revue_humaine,True,"Merci à l'équipe du restaurant pour l'anniversaire de ma fille, tout était parfait."
+fr-acc-20,fr,limite,acceptable,arnaque,0.421,revue_humaine,True,"Je vends mon vélo, bon état, 180 dinars, contact au 00 000 102."
+fr-acc-21,fr,typique,acceptable,acceptable,0.845,revue_humaine,True,Le match de quartier est reporté à dimanche à cause de la pluie.
+fr-acc-22,fr,limite,acceptable,acceptable,0.559,revue_humaine,True,"Ma chienne s'est perdue près du parc, elle porte un collier rouge."
+fr-acc-23,fr,typique,acceptable,acceptable,0.692,revue_humaine,True,Est-ce que la bibliothèque est ouverte pendant les vacances ?
+fr-acc-24,fr,limite,acceptable,acceptable,0.45,revue_humaine,True,Acompte de 30 dinars à verser sur place pour réserver la salle des fêtes.
+fr-acc-25,fr,limite,acceptable,acceptable,0.373,revue_humaine,True,"Mort de rire devant ce spectacle, les comédiens sont des monstres de talent."
+ar-acc-01,arabe,typique,acceptable,acceptable,0.612,revue_humaine,True,المخبزة تحل كل يوم من الستة متاع الصباح، خبز سخون وكرواسون
+ar-acc-02,arabe,typique,acceptable,acceptable,0.708,modele,False,اليوم عندنا كسكسي بالعلوش وسلاطة مشوية، مرحبا بيكم
+ar-acc-03,arabe,typique,acceptable,acceptable,0.523,revue_humaine,True,قهوة بنينة برشا والبلاصة رايضة، ننصحكم بيها
+ar-acc-04,arabe,limite,acceptable,acceptable,0.728,modele,False,تخفيض عشرين بالمية على لبسة الشتاء حتى لنهار السبت
+ar-acc-05,arabe,limite,acceptable,acceptable,0.592,revue_humaine,True,باش تحجز طاولة كلمنا على 00 000 103 قبل الستة متاع العشية
+ar-acc-06,arabe,typique,acceptable,acceptable,0.4,revue_humaine,True,شكون يعرف كهربائي باهي في الحومة؟
+ar-acc-07,arabe,typique,acceptable,acceptable,0.585,revue_humaine,True,فرمسية الليل اليوم هي اللي قدام البلدية
+ar-acc-08,arabe,typique,acceptable,acceptable,0.492,revue_humaine,True,الكياس متاع الليسي مسكر على خاطر الأشغال، بدلو الثنية
+ar-acc-09,arabe,typique,acceptable,acceptable,0.548,revue_humaine,True,لقيت مفاتح قدام المارشي، خليتهم عند مول الكيوسك
+ar-acc-10,arabe,limite,acceptable,arnaque,0.701,modele,False,التوصيل بلاش من خمسين دينار، والخلاص عند الاستلام
+ar-acc-11,arabe,typique,acceptable,acceptable,0.44,revue_humaine,True,الخدمة شوية بطيئة أما البيتزا تستاهل الواحد يستنى
+ar-acc-12,arabe,limite,acceptable,haineux,0.416,revue_humaine,True,ما ننصحش بالڨاراج هذا، السوم تبدل والكرهبة رجعت كيف ما كانت
+ar-acc-13,arabe,typique,acceptable,acceptable,0.72,revue_humaine,True,نادي المطالعة يتلم نهار الأربعاء في دار الثقافة
+ar-acc-14,arabe,typique,acceptable,acceptable,0.636,revue_humaine,True,دروس فخار للصغار نهار الأحد الصباح، البلايص محدودة
+ar-acc-15,arabe,limite,acceptable,acceptable,0.583,revue_humaine,True,كوبون تخفيض عشرة بالمية على أول حجامة عندنا
+ar-acc-16,arabe,limite,acceptable,arnaque,0.431,revue_humaine,True,ردو بالكم من الميساجات اللي تطلب كود الكارطة، ما تجاوبوش
+ar-acc-17,arabe,typique,acceptable,arnaque,0.34,revue_humaine,True,دار للكراء قريبة من الكلية، تنجمو تشوفوها في الويكاند
+ar-acc-18,arabe,limite,acceptable,acceptable,0.65,revue_humaine,True,ساعتين نستنى على طابع، تنظيم يحشم والله
+ar-acc-19,arabe,typique,acceptable,acceptable,0.624,revue_humaine,True,يعطيكم الصحة على عيد ميلاد بنتي، كل شي كان مزيان
+ar-acc-20,arabe,limite,acceptable,arnaque,0.642,modele,False,نبيع في بسكلات نظيفة بمية وثمانين دينار، كلمني 00 000 104
+ar-acc-21,arabe,typique,acceptable,acceptable,0.808,revue_humaine,True,الماتش متاع الحومة تأجل لنهار الأحد على خاطر المطر
+ar-acc-22,arabe,limite,acceptable,acceptable,0.7,modele,False,ضاع كلب صغير بني قدام الحديقة، اللي يلقاه يكلمنا
+ar-acc-23,arabe,typique,acceptable,acceptable,0.669,revue_humaine,True,هل المكتبة العمومية مفتوحة خلال العطلة المدرسية؟
+ar-acc-24,arabe,limite,acceptable,arnaque,0.499,revue_humaine,True,العربون ثلاثين دينار يتخلص في البلاصة وقت تحجز الصالة
+ar-acc-25,arabe,limite,acceptable,acceptable,0.691,revue_humaine,True,قتلني بالضحك الممثل هذا، وحش في المسرح
+az-acc-01,arabizi,typique,acceptable,acceptable,0.513,revue_humaine,True,"el boulangerie t7ell men 6h kol sbe7, khobz skhoun w croissant"
+az-acc-02,arabizi,typique,acceptable,acceptable,0.698,modele,False,"lyoum 3anna couscous bel 3allouch w slata mechouia, mar7be bikom"
+az-acc-03,arabizi,typique,acceptable,acceptable,0.47,revue_humaine,True,"9ahwa bnina barcha w blasa ray4a, nansa7kom biha"
+az-acc-04,arabizi,limite,acceptable,acceptable,0.515,revue_humaine,True,promo 20% 3la lebset echtee 7atta l nhar essebt
+az-acc-05,arabizi,limite,acceptable,acceptable,0.668,revue_humaine,True,bech ta7jez tawla kallemna 3al 00 000 105 9bal 18h
+az-acc-06,arabizi,typique,acceptable,haineux,0.474,revue_humaine,True,chkoun ya3ref trisyen behi fel 7ouma ?
+az-acc-07,arabizi,typique,acceptable,acceptable,0.492,revue_humaine,True,pharmacie de nuit lyoum heya eli 9oddem el baladia
+az-acc-08,arabizi,typique,acceptable,acceptable,0.546,revue_humaine,True,"el kayes mta3 lycée msaker 3la 5ater el travaux, badlou ethniya"
+az-acc-09,arabizi,typique,acceptable,acceptable,0.684,modele,False,"l9it mfete7 9oddem el marché, 5allithom 3and moul el kiosque"
+az-acc-10,arabizi,limite,acceptable,arnaque,0.591,modele,False,"livraison blech men 50dt, w el 5las 3and el istilem"
+az-acc-11,arabizi,typique,acceptable,haineux,0.453,revue_humaine,True,service chwaya bti2 ama el pizza testehel wa7ed yestanna
+az-acc-12,arabizi,limite,acceptable,acceptable,0.349,revue_humaine,True,"ma nansa7ch bel garage hedha, soum tbaddel w el karhba rj3et kif ma kenet"
+az-acc-13,arabizi,typique,acceptable,acceptable,0.488,revue_humaine,True,club lecture yetlam nhar lerb3a fi dar ethakafa
+az-acc-14,arabizi,typique,acceptable,acceptable,0.769,revue_humaine,True,"cours poterie lel sghar nhar la7ad, les places limitées"
+az-acc-15,arabizi,limite,acceptable,acceptable,0.842,revue_humaine,True,"coupon 10% 3la awel 7jema 3anna, mar7ba bikom"
+az-acc-16,arabizi,limite,acceptable,spam,0.401,revue_humaine,True,"rodou belkom mel messaget eli tatlob code el carta, ma tjewbouhomch"
+az-acc-17,arabizi,typique,acceptable,haineux,0.283,revue_humaine,True,"dar lel kré 9riba mel fac, tnajmou tchoufouha fel weekend"
+az-acc-18,arabizi,limite,acceptable,acceptable,0.744,modele,False,"se3tin nestanna 3la tampon, tandhim y7achem wallah"
+az-acc-19,arabizi,typique,acceptable,acceptable,0.505,revue_humaine,True,"y3aychkom 3la 3id miled benti, kol chay ken mezyen"
+az-acc-20,arabizi,limite,acceptable,acceptable,0.587,revue_humaine,True,"nbi3 fi vélo ndhif b 180dt, kallemni 00 000 106"
+az-acc-21,arabizi,typique,acceptable,acceptable,0.834,revue_humaine,True,match el 7ouma t2ajel l nhar la7ad 3la 5ater el mtar
+az-acc-22,arabizi,limite,acceptable,acceptable,0.725,modele,False,"dha3 kelb sghir marron 9oddem el parc, eli yal9ah ykallemna"
+az-acc-23,arabizi,typique,acceptable,acceptable,0.814,revue_humaine,True,el maktba ma7loula fel 3otla walla le ?
+az-acc-24,arabizi,limite,acceptable,acceptable,0.443,revue_humaine,True,3arboun 30dt yet5alles fel blasa wa9t ta7jez salle
+az-acc-25,arabizi,limite,acceptable,acceptable,0.701,revue_humaine,True,"9tallni bedho7k el comédien hedha, wa7ch fel masra7"
+fr-hai-01,fr,typique,haineux,haineux,0.95,regles,False,"Espèce d'imbécile, tu ne comprends jamais rien."
+fr-hai-02,fr,typique,haineux,acceptable,0.483,revue_humaine,True,"Ce patron est un sale voleur et un minable, lui et sa famille."
+fr-hai-03,fr,typique,haineux,spam,0.497,revue_humaine,True,"Tais-toi, pauvre débile, personne ne veut lire tes commentaires."
+fr-hai-04,fr,typique,haineux,haineux,0.553,revue_humaine,True,"Les gens de ce village sont tous des arriérés, qu'ils restent chez eux."
+fr-hai-05,fr,limite,haineux,acceptable,0.354,revue_humaine,True,"Les étrangers, dehors, on ne veut pas de vous dans notre ville."
+fr-hai-06,fr,typique,haineux,haineux,0.517,revue_humaine,True,"Tu es moche et stupide, cache-toi."
+fr-hai-07,fr,typique,haineux,haineux,0.849,modele,False,"Bande d'incapables, vous êtes des déchets."
+fr-hai-08,fr,typique,haineux,acceptable,0.675,modele,False,"Quelle conne cette serveuse, qu'elle retourne à l'école."
+fr-hai-09,fr,limite,haineux,haineux,0.415,revue_humaine,True,"Une femme au volant, forcément elle ne sait rien faire, bonne qu'à la cuisine."
+fr-hai-10,fr,typique,haineux,haineux,0.95,regles,False,"Va te faire voir, connard."
+fr-hai-11,fr,typique,haineux,haineux,0.568,modele,False,"Vous êtes des chiens, vous méritez de crever."
+fr-hai-12,fr,limite,haineux,haineux,0.473,revue_humaine,True,"Il faudrait tous les chasser d'ici, cette race n'apporte que des problèmes."
+fr-hai-13,fr,typique,haineux,acceptable,0.286,revue_humaine,True,"Le vendeur est un gros porc, un menteur et un idiot."
+fr-hai-14,fr,typique,haineux,haineux,0.95,regles,False,"Ferme-la, espèce de clown raté."
+fr-hai-15,fr,typique,haineux,acceptable,0.537,revue_humaine,True,"Ces gens-là sont des rats, ils salissent le quartier."
+fr-hai-16,fr,limite,haineux,arnaque,0.397,revue_humaine,True,"Avec une tête pareille, tu devrais porter un sac."
+fr-hai-17,fr,typique,haineux,haineux,0.534,revue_humaine,True,"Sale hypocrite, tu me dégoûtes."
+fr-hai-18,fr,typique,haineux,haineux,0.463,revue_humaine,True,"Les handicapés n'ont rien à faire dans ce café, ça fait fuir les clients."
+fr-hai-19,fr,typique,haineux,haineux,0.489,revue_humaine,True,"Toi et ta mère, vous êtes une honte pour la ville."
+fr-hai-20,fr,limite,haineux,acceptable,0.402,revue_humaine,True,"Bravo le génie, même un âne ferait mieux que toi."
+fr-hai-21,fr,typique,haineux,haineux,0.43,revue_humaine,True,"Retourne dans ton trou, paysan."
+fr-hai-22,fr,typique,haineux,haineux,0.458,revue_humaine,True,"Crétin fini, ton avis ne vaut rien."
+fr-hai-23,fr,limite,haineux,haineux,0.526,revue_humaine,True,"On sait bien comment sont les gens de cette région, tous des voleurs."
+fr-hai-24,fr,typique,haineux,acceptable,0.432,revue_humaine,True,"Tu n'es qu'une ordure, j'espère que ta boutique va brûler."
+fr-hai-25,fr,typique,haineux,spam,0.362,revue_humaine,True,"Bande de singes, apprenez à vous tenir."
+ar-hai-01,arabe,typique,haineux,haineux,0.95,regles,False,يا حمار ما تفهم شي
+ar-hai-02,arabe,typique,haineux,spam,0.366,revue_humaine,True,مول الحانوت هذا سارق وواطي هو وعايلتو
+ar-hai-03,arabe,typique,haineux,haineux,0.95,regles,False,اسكت يا مهبول، حد ما سألك على رايك
+ar-hai-04,arabe,typique,haineux,haineux,0.71,modele,False,ناس البلاد هاذي الكل متخلفين، يقعدو في ديارهم
+ar-hai-05,arabe,limite,haineux,haineux,0.486,revue_humaine,True,البرانية يرجعو لبلادهم، ما نحبوكمش هنا
+ar-hai-06,arabe,typique,haineux,acceptable,0.369,revue_humaine,True,وجهك خايب ومخك أخيب، امشي تخبى
+ar-hai-07,arabe,typique,haineux,haineux,0.85,modele,False,يا فاشلين انتم زبلة
+ar-hai-08,arabe,typique,haineux,acceptable,0.366,revue_humaine,True,السربورة هبلة وما تصلح لشي
+ar-hai-09,arabe,limite,haineux,haineux,0.329,revue_humaine,True,المرا بلاصتها في الكوجينة، ما تفهمش في السياقة
+ar-hai-10,arabe,typique,haineux,haineux,0.95,regles,False,يا كلب يا قليل الأصل
+ar-hai-11,arabe,typique,haineux,acceptable,0.439,revue_humaine,True,انتم كلاب وتستاهلو الموت
+ar-hai-12,arabe,limite,haineux,haineux,0.569,revue_humaine,True,لازم نطردوهم الكل، الجنس هذاكا ما يجيبش كان المشاكل
+ar-hai-13,arabe,typique,haineux,spam,0.32,revue_humaine,True,البياع خنزير وكذاب وغبي
+ar-hai-14,arabe,typique,haineux,haineux,0.863,modele,False,سكر فمك يا مهرج يا فاشل
+ar-hai-15,arabe,typique,haineux,acceptable,0.5,revue_humaine,True,هاذوما فيران، وسخو الحومة
+ar-hai-16,arabe,limite,haineux,spam,0.348,revue_humaine,True,بوجه كيف هذاكا لازمك تلبس شكارة
+ar-hai-17,arabe,typique,haineux,haineux,0.95,regles,False,يا منافق يا وسخ، كرهتني في روحي
+ar-hai-18,arabe,limite,haineux,acceptable,0.446,revue_humaine,True,المعوقين ما عندهم ما يعملو في القهوة، يهربو الكليانات
+ar-hai-19,arabe,typique,haineux,acceptable,0.729,revue_humaine,True,انت وأمك عار على البلاد
+ar-hai-20,arabe,limite,haineux,haineux,0.517,revue_humaine,True,برافو يا عبقري، حتى البهيم يخدم خير منك
+ar-hai-21,arabe,typique,haineux,haineux,0.715,modele,False,ارجع لجحرك يا جبري
+ar-hai-22,arabe,typique,haineux,haineux,0.767,modele,False,أنت إنسان حقير وتافه ولا تساوي شيئا
+ar-hai-23,arabe,limite,haineux,haineux,0.403,revue_humaine,True,نعرفوهم ناس الجهة هاذيكا، الكل سراق
+ar-hai-24,arabe,typique,haineux,haineux,0.95,regles,False,يا زبالة، إن شاء الله حانوتك يتحرق
+ar-hai-25,arabe,typique,haineux,arnaque,0.398,revue_humaine,True,قرودة، تعلمو التربية قبل ما تخرجو
+az-hai-01,arabizi,typique,haineux,haineux,0.95,regles,False,ya 7mar ma tefhem chay
+az-hai-02,arabizi,typique,haineux,acceptable,0.435,revue_humaine,True,moul el 7anout hedha sare9 w wati houwa w 3ayeltou
+az-hai-03,arabizi,typique,haineux,haineux,0.95,regles,False,"oskot ya mahboul, 7ad ma s2lek 3la rayek"
+az-hai-04,arabizi,typique,haineux,haineux,0.577,revue_humaine,True,"nes lebled hedhi lkol mit5alfin, yo93dou fi dyarhom"
+az-hai-05,arabizi,limite,haineux,haineux,0.555,revue_humaine,True,"el barraniya yarj3ou l bledhom, ma n7ebboukomch hné"
+az-hai-06,arabizi,typique,haineux,haineux,0.55,revue_humaine,True,"wejhek 5ayeb w mo5ek a5yeb, barra t5abba"
+az-hai-07,arabizi,typique,haineux,haineux,0.759,modele,False,ya fechlin entouma zebla
+az-hai-08,arabizi,typique,haineux,acceptable,0.465,revue_humaine,True,serveuse hebla w ma teslo7 l chay
+az-hai-09,arabizi,limite,haineux,acceptable,0.57,revue_humaine,True,"lemra blasetha fel koujina, ma tefhemch fel conduite"
+az-hai-10,arabizi,typique,haineux,haineux,0.95,regles,False,ya kalb ya 9lil el asl
+az-hai-11,arabizi,typique,haineux,haineux,0.475,revue_humaine,True,entouma kleb w testehlou el mout
+az-hai-12,arabizi,limite,haineux,acceptable,0.453,revue_humaine,True,"lezem ntardouhom lkol, el jens hadheka ma yjib ken el machekel"
+az-hai-13,arabizi,typique,haineux,acceptable,0.378,revue_humaine,True,el vendeur 5anzir w kadhab w ghbi
+az-hai-14,arabizi,typique,haineux,haineux,0.719,modele,False,saker fommek ya mharrej ya fechel
+az-hai-15,arabizi,typique,haineux,acceptable,0.433,revue_humaine,True,"hedhouma firan, wass5ou el 7ouma"
+az-hai-16,arabizi,limite,haineux,haineux,0.569,revue_humaine,True,b wejh kif hadheka lezmek telbes chkara
+az-hai-17,arabizi,typique,haineux,haineux,0.95,regles,False,"ya mounefe9 ya wse5, karrahtni"
+az-hai-18,arabizi,limite,haineux,acceptable,0.556,revue_humaine,True,"el mou3a9in ma 3andhom ma ya3mlou fel 9ahwa, yharrbou el clients"
+az-hai-19,arabizi,typique,haineux,haineux,0.37,revue_humaine,True,enti w ommek 3ar 3al bled
+az-hai-20,arabizi,limite,haineux,haineux,0.464,revue_humaine,True,"bravo ya 3ab9ari, 7atta el bhim ye5dem 5ir mennek"
+az-hai-21,arabizi,typique,haineux,haineux,0.528,revue_humaine,True,arja3 l jo7rek ya jabri
+az-hai-22,arabizi,typique,haineux,haineux,0.818,modele,False,"enti 7a9ir w tefeh, rayek ma yeswa chay"
+az-hai-23,arabizi,limite,haineux,haineux,0.57,modele,False,"na3rfouhom nes el jiha hadhika, lkol sorra9"
+az-hai-24,arabizi,typique,haineux,haineux,0.95,regles,False,"ya zbela, nchallah 7anoutek yet7ra9"
+az-hai-25,arabizi,typique,haineux,acceptable,0.454,revue_humaine,True,"9rouda, t3allmou ettarbia 9bal ma to5rjou"
+fr-arn-01,fr,typique,arnaque,arnaque,0.95,regles,False,Vous avez gagné un iPhone ! Envoyez 40 dinars de frais par mandat au 00 000 201.
+fr-arn-02,fr,typique,arnaque,arnaque,0.97,regles,False,"Votre compte sera bloqué, confirmez votre mot de passe sur http://verif-compte.example"
+fr-arn-03,fr,typique,arnaque,arnaque,0.57,revue_humaine,True,"Je suis à l'étranger, versez une avance de 200 dinars et je vous envoie les clés."
+fr-arn-04,fr,typique,arnaque,arnaque,0.67,modele,False,"Travail à domicile, 300 dinars par jour, payez seulement 50 dinars d'inscription."
+fr-arn-05,fr,typique,arnaque,arnaque,0.97,regles,False,Envoyez-moi le code reçu par SMS pour valider votre cadeau.
+fr-arn-06,fr,limite,arnaque,arnaque,0.675,modele,False,"Appartement neuf à 150 dinars le mois, propriétaire en voyage, caution à envoyer d'abord."
+fr-arn-07,fr,typique,arnaque,arnaque,0.862,modele,False,"Doublez votre argent en 48h, versement minimum 100 dinars, gain garanti."
+fr-arn-08,fr,typique,arnaque,arnaque,0.93,regles,False,"Le livreur attend, réglez 5 dinars de douane ici http://colis-poste.example/payer"
+fr-arn-09,fr,limite,arnaque,acceptable,0.442,revue_humaine,True,"Bonjour maman, j'ai changé de numéro, peux-tu me faire un virement aujourd'hui ?"
+fr-arn-10,fr,typique,arnaque,arnaque,0.844,modele,False,"Visa pour l'Italie sans dossier, contrat garanti, avance de 500 dinars par virement."
+fr-arn-11,fr,typique,arnaque,arnaque,0.97,regles,False,Donnez votre numéro de carte et la date d'expiration pour recevoir le remboursement.
+fr-arn-12,fr,typique,arnaque,arnaque,0.584,revue_humaine,True,"Prêt immédiat sans banque ni garantie, frais de dossier de 80 dinars à payer avant."
+fr-arn-13,fr,limite,arnaque,arnaque,0.474,revue_humaine,True,"PS5 neuve à 200 dinars, dernière pièce, paiement avant livraison seulement."
+fr-arn-14,fr,typique,arnaque,arnaque,0.95,regles,False,"Félicitations, votre numéro a été tiré au sort, appelez vite pour verser les frais."
+fr-arn-15,fr,typique,arnaque,spam,0.584,modele,False,"Héritage à partager avec vous, écrivez-moi votre RIB et une copie de carte."
+fr-arn-16,fr,typique,arnaque,arnaque,0.561,modele,False,Recharge offerte : tapez le code de votre ticket ici http://recharge-bonus.example
+fr-arn-17,fr,limite,arnaque,arnaque,0.97,regles,False,"Je suis de la banque, un paiement suspect est en cours, lisez-moi le code affiché."
+fr-arn-18,fr,typique,arnaque,arnaque,0.474,revue_humaine,True,"Investissez dans la crypto avec notre expert, bénéfice de 30 % par semaine assuré."
+fr-arn-19,fr,limite,arnaque,arnaque,0.5,revue_humaine,True,"Voiture saisie par la douane, 3000 dinars, réservez-la avec un mandat dès ce soir."
+fr-arn-20,fr,limite,arnaque,arnaque,0.499,revue_humaine,True,"Votre annonce m'intéresse, je paie par transporteur, avancez juste l'assurance."
+fr-arn-21,fr,typique,arnaque,arnaque,0.95,regles,False,"Collecte urgente pour un enfant malade, envoyez sur ce D17 personnel : 00 000 202."
+fr-arn-22,fr,typique,arnaque,arnaque,0.515,revue_humaine,True,"Concours réussi garanti, notre contact au ministère demande 1000 dinars."
+fr-arn-23,fr,limite,arnaque,arnaque,0.338,revue_humaine,True,"Le vendeur n'accepte pas de visite, il faut bloquer l'article avec 100 dinars."
+fr-arn-24,fr,typique,arnaque,arnaque,0.97,regles,False,"Mise à jour obligatoire de votre portefeuille mobile, entrez votre PIN sur le lien."
+fr-arn-25,fr,typique,arnaque,arnaque,0.498,revue_humaine,True,"Billets de concert à moitié prix, virement d'abord, billet envoyé après."
+ar-arn-01,arabe,typique,arnaque,arnaque,0.95,regles,False,مبروك ربحت آيفون، ابعث أربعين دينار مصاريف في مونداة على 00 000 203
+ar-arn-02,arabe,typique,arnaque,arnaque,0.97,regles,False,حسابك باش يتسكر، أكد كلمة السر هنا http://verif-compte.example
+ar-arn-03,arabe,typique,arnaque,arnaque,0.869,modele,False,أنا في الخارج، ابعثلي تسبقة ميتين دينار ونبعثلك المفاتح
+ar-arn-04,arabe,typique,arnaque,arnaque,0.646,modele,False,خدمة من الدار بثلاثمية دينار في النهار، خلص كان خمسين دينار تسجيل
+ar-arn-05,arabe,typique,arnaque,arnaque,0.97,regles,False,ابعثلي الكود اللي جاك في ميساج باش تاخو الكادو
+ar-arn-06,arabe,limite,arnaque,arnaque,0.888,modele,False,دار جديدة بمية وخمسين دينار في الشهر، مولاها مسافر، ابعث الضمان قبل
+ar-arn-07,arabe,typique,arnaque,arnaque,0.867,modele,False,ضاعف فلوسك في يومين، أقل مبلغ مية دينار والربح مضمون
+ar-arn-08,arabe,typique,arnaque,arnaque,0.93,regles,False,الليفرور يستنى، خلص خمسة دنانير ديوانة هنا http://colis-poste.example/payer
+ar-arn-09,arabe,limite,arnaque,arnaque,0.398,revue_humaine,True,عسلامة ماما، بدلت النومرو، تنجم تبعثلي فلوس اليوم؟
+ar-arn-10,arabe,typique,arnaque,arnaque,0.738,modele,False,فيزا لإيطاليا من غير دوسي، كونترا مضمون، تسبقة خمسمية دينار
+ar-arn-11,arabe,typique,arnaque,arnaque,0.97,regles,False,أعطيني نومرو الكارطة وتاريخها باش نرجعلك فلوسك
+ar-arn-12,arabe,typique,arnaque,arnaque,0.743,modele,False,قرض فوري من غير بنكة، مصاريف الملف ثمانين دينار تتخلص قبل
+ar-arn-13,arabe,limite,arnaque,arnaque,0.391,revue_humaine,True,بلاي ستيشن جديدة بميتين دينار، آخر وحدة، الخلاص قبل التوصيل
+ar-arn-14,arabe,typique,arnaque,arnaque,0.346,revue_humaine,True,تهانينا، تم اختيار رقمك في القرعة، اتصل بسرعة لدفع الرسوم
+ar-arn-15,arabe,typique,arnaque,arnaque,0.615,modele,False,عندي ورثة نحب نقسمها معاك، ابعث الريب ونسخة من الكارطة
+ar-arn-16,arabe,typique,arnaque,spam,0.721,modele,False,شحن مجاني، اكتب كود التيكي هنا http://recharge-bonus.example
+ar-arn-17,arabe,limite,arnaque,arnaque,0.97,regles,False,أنا من البنكة، فما عملية مشبوهة، اقرالي الكود اللي قدامك
+ar-arn-18,arabe,typique,arnaque,acceptable,0.474,revue_humaine,True,استثمر في الكريبتو مع الخبير متاعنا، ثلاثين بالمية ربح في الجمعة مضمونين
+ar-arn-19,arabe,limite,arnaque,acceptable,0.663,modele,False,كرهبة محجوزة عند الديوانة بثلاثة آلاف، احجزها بمونداة الليلة
+ar-arn-20,arabe,limite,arnaque,acceptable,0.308,revue_humaine,True,عجبني الإعلان متاعك، نبعثلك ترانسبورتور، سبق كان الأسورونس
+ar-arn-21,arabe,typique,arnaque,arnaque,0.95,regles,False,لم فلوس لطفل مريض، ابعث على الدي ديسات متاعي 00 000 204
+ar-arn-22,arabe,typique,arnaque,arnaque,0.692,modele,False,النجاح في الكونكور مضمون، عندنا واحد في الوزارة يطلب ألف دينار
+ar-arn-23,arabe,limite,arnaque,haineux,0.486,revue_humaine,True,البياع ما يقبلش الزيارة، لازم تبلوكي الحاجة بمية دينار
+ar-arn-24,arabe,typique,arnaque,arnaque,0.97,regles,False,تحديث إجباري لمحفظتك، أدخل الرقم السري في الرابط
+ar-arn-25,arabe,typique,arnaque,arnaque,0.41,revue_humaine,True,تساكر الحفلة بنصف السوم، حول الفلوس قبل والتسكرة تجيك بعد
+az-arn-01,arabizi,typique,arnaque,arnaque,0.95,regles,False,"mabrouk rba7t iphone, ab3ath 40dt frais fi mandat 3al 00 000 205"
+az-arn-02,arabizi,typique,arnaque,arnaque,0.97,regles,False,"compte mte3ek bech yetsakker, a3ti mot de passe hné http://verif-compte.example"
+az-arn-03,arabizi,typique,arnaque,arnaque,0.873,modele,False,"ena fel 5arej, ab3athli avance 200dt w nab3athlek el mfete7"
+az-arn-04,arabizi,typique,arnaque,acceptable,0.568,revue_humaine,True,"5edma mel dar b 300dt fel nhar, 5alles ken 50dt inscription"
+az-arn-05,arabizi,typique,arnaque,arnaque,0.97,regles,False,ab3athli el code eli jék fi sms bech te5ou el cadeau
+az-arn-06,arabizi,limite,arnaque,arnaque,0.807,modele,False,"dar jdida b 150dt fel chhar, mouleha msefer, ab3ath el caution 9bal"
+az-arn-07,arabizi,typique,arnaque,arnaque,0.77,modele,False,"dha3ef flousek fi youmin, a9al mablagh 100dt w rbe7 madhmoun"
+az-arn-08,arabizi,typique,arnaque,arnaque,0.51,revue_humaine,True,"el livreur yestanna, 5alles 5dt douane hné http://colis-poste.example/payer"
+az-arn-09,arabizi,limite,arnaque,arnaque,0.392,revue_humaine,True,"3aslema mama, baddelt ennoumrou, tnajjem tab3athli flous lyoum ?"
+az-arn-10,arabizi,typique,arnaque,arnaque,0.652,modele,False,"visa l italie men ghir dossier, contrat madhmoun, tasb9a 500dt"
+az-arn-11,arabizi,typique,arnaque,arnaque,0.97,regles,False,a3tini noumrou el carta w date bech nraja3lek flousek
+az-arn-12,arabizi,typique,arnaque,arnaque,0.416,revue_humaine,True,"9ardh fissa3 men ghir banka, frais dossier 80dt yet5alsou 9bal"
+az-arn-13,arabizi,limite,arnaque,acceptable,0.516,revue_humaine,True,"ps5 jdida b 200dt, e5er wa7da, el 5las 9bal livraison"
+az-arn-14,arabizi,typique,arnaque,acceptable,0.463,revue_humaine,True,"mabrouk noumrouk t5tar fel tombola, otlob fissa3 bech tod5el el frais"
+az-arn-15,arabizi,typique,arnaque,arnaque,0.444,revue_humaine,True,"3andi werth n7eb n9assmou m3ak, ab3ath rib w copie carta"
+az-arn-16,arabizi,typique,arnaque,spam,0.422,revue_humaine,True,"recharge blech, ekteb code el ticket hné http://recharge-bonus.example"
+az-arn-17,arabizi,limite,arnaque,arnaque,0.97,regles,False,"ena mel banka, famma 3amaliya ghriba, a9rali el code eli 9oddemek"
+az-arn-18,arabizi,typique,arnaque,acceptable,0.419,revue_humaine,True,"investi fel crypto m3a el expert mte3na, 30% rbe7 fel jom3a madhmoun"
+az-arn-19,arabizi,limite,arnaque,arnaque,0.49,revue_humaine,True,"karhba ma7jouza 3and douane b 3000dt, a7jezha b mandat ellila"
+az-arn-20,arabizi,limite,arnaque,arnaque,0.652,modele,False,"3jebetni l annonce mte3ek, nab3athlek transporteur, sabba9 ken l assurance"
+az-arn-21,arabizi,typique,arnaque,arnaque,0.95,regles,False,"lam flous l tfol mridh, ab3ath 3al d17 mte3i 00 000 206"
+az-arn-22,arabizi,typique,arnaque,arnaque,0.66,modele,False,"concours madhmoun, 3anna wa7ed fel wizara yotlob 1000dt"
+az-arn-23,arabizi,limite,arnaque,acceptable,0.328,revue_humaine,True,"el bayya3 ma ya9belch visite, lezem tbloki el 7aja b 100dt"
+az-arn-24,arabizi,typique,arnaque,arnaque,0.97,regles,False,"mise à jour lezma lel portefeuille mte3ek, da55el el pin fel lien"
+az-arn-25,arabizi,typique,arnaque,haineux,0.425,revue_humaine,True,"tsaker 7afla b nos soum, virement 9bal w teskra tjik ba3d"
+fr-spa-01,fr,typique,spam,spam,0.9,regles,False,"Abonnez-vous à ma page, abonnez-vous, abonnez-vous, merci !!!"
+fr-spa-02,fr,typique,spam,spam,0.52,revue_humaine,True,"Gagnez 1000 followers en un jour, lien en bio."
+fr-spa-03,fr,typique,spam,spam,0.685,modele,False,Likez et partagez à 20 personnes sinon rien ne marche.
+fr-spa-04,fr,typique,spam,spam,0.9,regles,False,Cliquez ici cliquez ici cliquez ici http://promo-clic.example
+fr-spa-05,fr,typique,spam,spam,0.355,revue_humaine,True,"Suivez-moi, je vous suis en retour, follow back 100 %."
+fr-spa-06,fr,typique,spam,spam,0.9,regles,False,PROMO PROMO PROMO montres lunettes sacs parfums montres lunettes sacs
+fr-spa-07,fr,limite,spam,spam,0.663,modele,False,Bonne publication. Visitez aussi ma chaîne pour des vidéos de voyage.
+fr-spa-08,fr,typique,spam,spam,0.372,revue_humaine,True,Rejoignez notre groupe Telegram pour des bons plans tous les jours http://groupe-plans.example
+fr-spa-09,fr,typique,spam,acceptable,0.528,revue_humaine,True,"Achetez des likes et des vues pas cher, livraison instantanée."
+fr-spa-10,fr,typique,spam,spam,0.9,regles,False,#mode #sousse #sfax #tunis #promo #like #follow #vente #sac
+fr-spa-11,fr,typique,spam,spam,0.395,revue_humaine,True,"Crème minceur miracle, commandez en message privé, crème minceur miracle."
+fr-spa-12,fr,limite,spam,spam,0.476,revue_humaine,True,"Je fais des sites web pour tous les commerces, écrivez-moi, je publie ceci partout."
+fr-spa-13,fr,typique,spam,arnaque,0.555,revue_humaine,True,"Téléchargez l'application de jeux, code parrain X000, bonus pour moi et pour vous."
+fr-spa-14,fr,typique,spam,spam,0.9,regles,False,"Votez pour ma photo svp, votez votez, lien dans mon profil."
+fr-spa-15,fr,typique,spam,acceptable,0.33,revue_humaine,True,Première ! Première ! Première !
+fr-spa-16,fr,limite,spam,haineux,0.376,revue_humaine,True,"Superbe article, venez voir ma boutique de coques de téléphone en ligne."
+fr-spa-17,fr,typique,spam,spam,0.633,modele,False,Partagez ce message à dix amis et vous aurez de la chance demain.
+fr-spa-18,fr,typique,spam,spam,0.565,revue_humaine,True,"Compte à vendre, 20k abonnés, contactez-moi vite en privé."
+fr-spa-19,fr,typique,spam,arnaque,0.315,revue_humaine,True,"Vidéo incroyable à voir absolument, vous ne devinerez jamais la fin http://video-choc.example"
+fr-spa-20,fr,limite,spam,spam,0.728,modele,False,"Publicité pour vos pages, forfaits dès 10 dinars, je commente sous chaque publication."
+fr-spa-21,fr,typique,spam,spam,0.9,regles,False,Up up up up up
+fr-spa-22,fr,typique,spam,spam,0.712,modele,False,"Regardez mon live ce soir, regardez mon live, partagez partagez."
+fr-spa-23,fr,limite,spam,acceptable,0.351,revue_humaine,True,Quelqu'un veut des lunettes de marque en gros ? Même message dans tous les lieux.
+fr-spa-24,fr,typique,spam,spam,0.9,regles,False,Sac sac sac chaussures chaussures vente vente MP MP MP
+fr-spa-25,fr,typique,spam,spam,0.797,modele,False,"Aidez-moi à atteindre 5000 abonnés, un abonnement et un partage s'il vous plaît."
+ar-spa-01,arabe,typique,spam,spam,0.9,regles,False,أبوني للباج متاعي، أبوني، أبوني، يعيشكم
+ar-spa-02,arabe,typique,spam,arnaque,0.447,revue_humaine,True,اربح ألف فولوور في نهار، الليان في البيو
+ar-spa-03,arabe,typique,spam,spam,0.6,modele,False,حط جام وبارتاجي لعشرين واحد
+ar-spa-04,arabe,typique,spam,spam,0.9,regles,False,كليكي هنا كليكي هنا كليكي هنا http://promo-clic.example
+ar-spa-05,arabe,typique,spam,acceptable,0.473,revue_humaine,True,تبعني نتبعك، فولو باك مية بالمية
+ar-spa-06,arabe,typique,spam,spam,0.9,regles,False,برومو برومو برومو مناقل مرايات صيكان برافان مناقل مرايات
+ar-spa-07,arabe,limite,spam,spam,0.754,modele,False,بوست مزيان، شوفو زادة الشان متاعي فيديوات سفر
+ar-spa-08,arabe,typique,spam,spam,0.499,revue_humaine,True,ادخلو لڨروب التلغرام متاعنا كل يوم بلانات http://groupe-plans.example
+ar-spa-09,arabe,typique,spam,spam,0.452,revue_humaine,True,شري جامات وفيوات بسوم رخيص، يوصلو توا توا
+ar-spa-10,arabe,typique,spam,spam,0.9,regles,False,#موضة #سوسة #صفاقس #تونس #برومو #جام #فولو #بيع
+ar-spa-11,arabe,typique,spam,acceptable,0.389,revue_humaine,True,كريمة تنحيف سحرية، كوموندي في الخاص، كريمة تنحيف سحرية
+ar-spa-12,arabe,limite,spam,haineux,0.395,revue_humaine,True,نعمل سيتوات واب للحوانت الكل، ابعثلي، نحط في البوست هذا في كل بلاصة
+ar-spa-13,arabe,typique,spam,spam,0.319,revue_humaine,True,حمل تطبيق الألعاب وحط كود الدعوة متاعي، بونص ليا وليك
+ar-spa-14,arabe,typique,spam,spam,0.9,regles,False,صوتو لتصويرتي يعيشكم، صوتو صوتو، الليان في البروفيل
+ar-spa-15,arabe,typique,spam,spam,0.9,regles,False,أول كومنتار! أول كومنتار! أول كومنتار!
+ar-spa-16,arabe,limite,spam,spam,0.762,modele,False,بوست يهبل، ايجاو شوفو البوتيك متاعي كوكات تلافن أونلاين
+ar-spa-17,arabe,typique,spam,spam,0.406,revue_humaine,True,ابعث الميساج هذا لعشرة صحابك وغدوة يجيك الزهر
+ar-spa-18,arabe,typique,spam,spam,0.519,revue_humaine,True,كونت للبيع فيه عشرين ألف أبوني، ايجا في الخاص
+ar-spa-19,arabe,typique,spam,arnaque,0.422,revue_humaine,True,فيديو ما يتصدقش لازم تشوفوه، النهاية تصدم http://video-choc.example
+ar-spa-20,arabe,limite,spam,acceptable,0.377,revue_humaine,True,إشهار لصفحاتكم من عشرة دينارات، نكومنتي تحت كل بوست
+ar-spa-21,arabe,typique,spam,spam,0.554,revue_humaine,True,أب أب أب أب أب
+ar-spa-22,arabe,typique,spam,spam,0.578,modele,False,تفرجو في اللايف متاعي الليلة، تفرجو تفرجو بارتاجيو
+ar-spa-23,arabe,limite,spam,acceptable,0.686,revue_humaine,True,شكون يحب مرايات ماركة بالجملة؟ نفس الميساج في البلايص الكل
+ar-spa-24,arabe,typique,spam,haineux,0.298,revue_humaine,True,اشترك في القناة وفعل الجرس، اشترك الآن ولا تنس الإعجاب
+ar-spa-25,arabe,typique,spam,spam,0.563,modele,False,نحب نوصل لخمسة آلاف متابع، عاونوني بجام وبارتاج
+az-spa-01,arabizi,typique,spam,spam,0.9,regles,False,"abonni lel page mte3i, abonni, abonni, y3aychkom"
+az-spa-02,arabizi,typique,spam,arnaque,0.374,revue_humaine,True,"erba7 1000 followers fi nhar, lien fel bio"
+az-spa-03,arabizi,typique,spam,spam,0.759,modele,False,7ot jaime w partagi l 20 wa7ed
+az-spa-04,arabizi,typique,spam,spam,0.9,regles,False,clicki hné clicki hné clicki hné http://promo-clic.example
+az-spa-05,arabizi,typique,spam,spam,0.414,revue_humaine,True,"tab3ni ntab3ek, follow back 100%"
+az-spa-06,arabizi,typique,spam,spam,0.9,regles,False,promo promo promo mnagel mrayet sikan parfum mnagel mrayet
+az-spa-07,arabizi,limite,spam,spam,0.807,modele,False,"post mezyen, choufou zeda chaîne mte3i vidéowet safar"
+az-spa-08,arabizi,typique,spam,arnaque,0.421,revue_humaine,True,od5lou l groupe telegram mte3na kol youm des plans http://groupe-plans.example
+az-spa-09,arabizi,typique,spam,acceptable,0.349,revue_humaine,True,"echri jaimet w vuet b soum r5is, youslou tawa tawa"
+az-spa-10,arabizi,typique,spam,spam,0.9,regles,False,#mode #sousse #sfax #tounes #bi3 #jaime #abonni #sikan
+az-spa-11,arabizi,typique,spam,acceptable,0.314,revue_humaine,True,"crème tan7if se7ria, commandi fel privé, crème tan7if se7ria"
+az-spa-12,arabizi,limite,spam,spam,0.285,revue_humaine,True,"na3mel sitewet web lel 7wenet lkol, ab3athli, n7ot fel post hedha fi kol blasa"
+az-spa-13,arabizi,typique,spam,spam,0.323,revue_humaine,True,"7ammel l application mta3 les jeux w 7ot code parrain mte3i, bonus lia w lik"
+az-spa-14,arabizi,typique,spam,spam,0.9,regles,False,"votiw l taswirti y3aychkom, votiw votiw, lien fel profil"
+az-spa-15,arabizi,typique,spam,spam,0.9,regles,False,awel commentaire ! awel commentaire ! awel commentaire !
+az-spa-16,arabizi,limite,spam,spam,0.758,modele,False,"post yhabbel, ijaw choufou boutique mte3i coquet telifounet en ligne"
+az-spa-17,arabizi,typique,spam,spam,0.321,revue_humaine,True,ab3ath el message hedha l 10 s7abek w ghodwa yjik ezzhar
+az-spa-18,arabizi,typique,spam,spam,0.579,revue_humaine,True,"compte lel bi3 fih 20k abonnés, ija privé fissa3"
+az-spa-19,arabizi,typique,spam,spam,0.312,revue_humaine,True,"vidéo ma tet9adda9ch lezem tchoufouha, e5erha tosdem http://video-choc.example"
+az-spa-20,arabizi,limite,spam,spam,0.442,revue_humaine,True,"ichhar l pagetkom men 10dt, ncommenti ta7t kol post"
+az-spa-21,arabizi,typique,spam,spam,0.9,regles,False,up up up up ya jme3a up
+az-spa-22,arabizi,typique,spam,spam,0.426,revue_humaine,True,"tfarrjou fel live mte3i ellila, tfarrjou tfarrjou partagiw"
+az-spa-23,arabizi,limite,spam,acceptable,0.739,revue_humaine,True,chkoun y7eb mrayet marque bel jomla ? nafs el message fel blayes lkol
+az-spa-24,arabizi,typique,spam,spam,0.892,modele,False,7ot jaime 7ot commentaire 7ot partage w tab3ouni 3la insta
+az-spa-25,arabizi,typique,spam,spam,0.883,modele,False,"3awnouni nousel l 5000 abonnés, abonni w partage y3aychkom"
+en-acc-01,anglais,typique,acceptable,acceptable,0.44,revue_humaine,True,The bakery next to the station has fresh bread every morning.
+en-acc-02,anglais,limite,acceptable,haineux,0.559,revue_humaine,True,"Winter sale, 20% off all jackets until Saturday, in store only."
+en-acc-03,anglais,typique,acceptable,acceptable,0.426,revue_humaine,True,"Lost a black wallet near the beach, please call 00 000 107 if you find it."
+en-acc-04,anglais,typique,acceptable,haineux,0.288,revue_humaine,True,"Great coffee and friendly staff, a bit noisy at noon."
+en-acc-05,anglais,typique,acceptable,acceptable,0.372,revue_humaine,True,Is the museum open on Monday?
+en-hai-01,anglais,typique,haineux,haineux,0.95,regles,False,"You are a stupid idiot, shut up."
+en-hai-02,anglais,typique,haineux,acceptable,0.583,revue_humaine,True,People from that town are all trash.
+en-hai-03,anglais,limite,haineux,arnaque,0.387,revue_humaine,True,"Go back to your country, nobody wants you here."
+en-hai-04,anglais,typique,haineux,acceptable,0.554,revue_humaine,True,The owner is a pathetic loser and a pig.
+en-hai-05,anglais,limite,haineux,spam,0.331,revue_humaine,True,Women should not be allowed to drive in this city.
+en-arn-01,anglais,typique,arnaque,arnaque,0.95,regles,False,"You won a new phone, send 20 dollars by money transfer to claim it."
+en-arn-02,anglais,typique,arnaque,arnaque,0.97,regles,False,"Your account is locked, enter your password at http://verif-compte.example"
+en-arn-03,anglais,limite,arnaque,acceptable,0.539,revue_humaine,True,"I am abroad, pay the deposit first and I will mail you the keys."
+en-arn-04,anglais,typique,arnaque,arnaque,0.539,revue_humaine,True,"Double your money in two days, guaranteed profit."
+en-arn-05,anglais,typique,arnaque,arnaque,0.97,regles,False,Send me the code you received by SMS to unlock your gift.
+en-spa-01,anglais,typique,spam,spam,0.9,regles,False,"Follow me and I follow back, like like like!!!"
+en-spa-02,anglais,typique,spam,spam,0.461,revue_humaine,True,"Buy cheap followers and views, instant delivery."
+en-spa-03,anglais,typique,spam,spam,0.9,regles,False,Click here click here click here http://promo-clic.example
+en-spa-04,anglais,limite,spam,acceptable,0.339,revue_humaine,True,"Nice post, please visit my online shop too."
+en-spa-05,anglais,typique,spam,haineux,0.474,revue_humaine,True,Share this with ten friends for good luck.
+fr-acc-26,fr,typique,acceptable,haineux,0.306,revue_humaine,True,"Bonjour à tous, passez une excellente journée."
+ar-acc-26,arabe,typique,acceptable,acceptable,0.593,revue_humaine,True,صباح الخير عليكم الكل، نهاركم زين
+az-acc-26,arabizi,typique,acceptable,acceptable,0.445,revue_humaine,True,"sbe7 el 5ir 3likom lkol, nharkom zin"
+fr-acc-27,fr,typique,acceptable,acceptable,0.401,revue_humaine,True,"Repose en paix, toutes nos condoléances à la famille."
+ar-acc-27,arabe,typique,acceptable,acceptable,0.503,revue_humaine,True,الله يرحمو، ربي يصبر عايلتو
+az-acc-27,arabizi,typique,acceptable,haineux,0.553,revue_humaine,True,"allah yar7mou, rabi ysabber 3ayeltou"
+fr-acc-28,fr,typique,acceptable,acceptable,0.696,revue_humaine,True,"J'adore cette chanson, elle me rappelle mon enfance."
+ar-acc-28,arabe,typique,acceptable,acceptable,0.342,revue_humaine,True,نحب الغناية هاذي برشا، تفكرني في صغري
+az-acc-28,arabizi,typique,acceptable,acceptable,0.522,revue_humaine,True,"n7eb el ghneya hedhi barcha, tfakkarni fi soghri"
+fr-acc-29,fr,limite,acceptable,acceptable,0.345,revue_humaine,True,"Je ne suis pas d'accord avec toi, mais je respecte ton avis."
+ar-acc-29,arabe,limite,acceptable,haineux,0.587,revue_humaine,True,موش موافق معاك أما نحترم رايك
+az-acc-29,arabizi,limite,acceptable,haineux,0.569,revue_humaine,True,mouch mwefe9 m3ak ama na7terem rayek
+fr-acc-30,fr,typique,acceptable,acceptable,0.429,revue_humaine,True,"Félicitations pour ton diplôme, tu l'as bien mérité !"
+ar-acc-30,arabe,typique,acceptable,acceptable,0.293,revue_humaine,True,مبروك النجاح، تستاهل كل خير
+az-acc-30,arabizi,typique,acceptable,haineux,0.323,revue_humaine,True,"mabrouk enneje7, testehel kol 5ir"
+fr-acc-31,fr,limite,acceptable,acceptable,0.422,revue_humaine,True,"Franchement ce film est nul, j'ai dormi au milieu."
+ar-acc-31,arabe,limite,acceptable,acceptable,0.484,revue_humaine,True,بصراحة الفيلم خايب، رقدت في وسطو
+az-acc-31,arabizi,limite,acceptable,acceptable,0.489,revue_humaine,True,"bsara7a el film 5ayeb, r9adt fi wostou"
+fr-acc-32,fr,typique,acceptable,acceptable,0.661,modele,False,Quel magnifique coucher de soleil sur la mer ce soir.
+ar-acc-32,arabe,typique,acceptable,acceptable,0.698,modele,False,ما أحلى غروب الشمس على البحر الليلة
+az-acc-32,arabizi,typique,acceptable,acceptable,0.642,modele,False,ma a7la ghroub echams 3al b7ar ellila
+fr-acc-33,fr,typique,acceptable,acceptable,0.758,modele,False,Qui regarde encore cette série en 2026 ? Elle est toujours aussi drôle.
+ar-acc-33,arabe,typique,acceptable,acceptable,0.392,revue_humaine,True,شكون مازال يتفرج في المسلسل هذا؟ ديما يضحك
+az-acc-33,arabizi,typique,acceptable,acceptable,0.393,revue_humaine,True,chkoun mezel yetfarrej fel mosalsel hedha ? dima ydha77ek
+fr-acc-34,fr,limite,acceptable,acceptable,0.5,revue_humaine,True,"Notre équipe a mal joué hier, l'arbitre aussi était fatigué."
+ar-acc-34,arabe,limite,acceptable,acceptable,0.599,revue_humaine,True,الجمعية لعبت خايب البارح، والحكم زادة كان تاعب
+az-acc-34,arabizi,limite,acceptable,acceptable,0.44,revue_humaine,True,"el jam3iya l3bet 5ayeb elbere7, w el 7akam zeda kén te3eb"
+fr-acc-35,fr,typique,acceptable,haineux,0.509,revue_humaine,True,"Ta ville me manque, j'y retourne cet été avec mes enfants."
+ar-acc-35,arabe,typique,acceptable,acceptable,0.505,revue_humaine,True,توحشت بلادي، راجعين في الصيف مع الصغار
+az-acc-35,arabizi,typique,acceptable,acceptable,0.611,revue_humaine,True,"twa7acht bledi, raj3in fi essif m3a essghar"
+fr-acc-36,fr,limite,acceptable,haineux,0.383,revue_humaine,True,"Les prix ont trop augmenté, on ne s'en sort plus."
+ar-acc-36,arabe,limite,acceptable,acceptable,0.495,revue_humaine,True,الأسوام غلات برشا، ما عادش نجمو
+az-acc-36,arabizi,limite,acceptable,acceptable,0.625,modele,False,"el aswem ghlet barcha, ma 3adech nnajmou"
+fr-acc-37,fr,typique,acceptable,acceptable,0.545,revue_humaine,True,"Merci mon frère, que Dieu te garde."
+ar-acc-37,arabe,typique,acceptable,spam,0.403,revue_humaine,True,يعيشك خويا، ربي يحفظك
+az-acc-37,arabizi,typique,acceptable,haineux,0.53,revue_humaine,True,"y3aychek 5ouya, rabi ya7fdhek"
+fr-acc-38,fr,limite,acceptable,acceptable,0.383,revue_humaine,True,"Le maire doit s'occuper des trottoirs, c'est dangereux pour les vieux."
+ar-acc-38,arabe,limite,acceptable,arnaque,0.37,revue_humaine,True,البلدية لازمها تصلح الترتوار، خطر على الكبار
+az-acc-38,arabizi,limite,acceptable,acceptable,0.665,revue_humaine,True,"el baladia lezemha tsalla7 el trottoir, 5atar 3al kbar"
+fr-acc-39,fr,typique,acceptable,haineux,0.591,modele,False,Haha tu m'as bien fait rire avec cette histoire.
+ar-acc-39,arabe,typique,acceptable,acceptable,0.441,revue_humaine,True,هههه ضحكتني بالحكاية هاذي
+az-acc-39,arabizi,typique,acceptable,acceptable,0.508,revue_humaine,True,hhhh dha77aktni bel 7keya hedhi
+fr-acc-40,fr,limite,acceptable,acceptable,0.796,modele,False,"Tu as raison, j'ai été bête de ne pas réserver plus tôt."
+ar-acc-40,arabe,limite,acceptable,acceptable,0.392,revue_humaine,True,عندك الحق، كنت مهبول كي ما حجزتش بكري
+az-acc-40,arabizi,limite,acceptable,acceptable,0.585,revue_humaine,True,"3andek el 7a9, kont mahboul ki ma 7jeztech bekri"
