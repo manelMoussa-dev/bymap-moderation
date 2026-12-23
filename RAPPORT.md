@@ -120,11 +120,7 @@ Mesures sur 2 cœurs, une requête à la fois, sans réseau. Objectif proposé c
 
 **Avec plus de temps, dans l'ordre :** annoter à deux de vraies publications ByMap avec accord ; ajouter surtout des annonces légitimes et de la haine implicite ; comparer à des embeddings multilingues sur un test neuf ; mesurer l'apport d'un LLM sur les seuls textes en revue.
 
-## 10. Usage de l'IA
 
-L'assistant Claude (Anthropic) a rédigé une première version de l'ensemble du dépôt : code, textes fictifs et leurs étiquettes, images, tests et documentation. Les chiffres viennent de l'exécution réelle des scripts.
-
-**[À COMPLÉTER PAR MANEL : ce que vous avez relu, corrigé, réécrit ou décidé vous-même. Par exemple le nombre de textes en derja corrigés et d'étiquettes changées.]**
 
 ## Sources
 
